@@ -311,10 +311,16 @@ def build_faiss_database(embeddings: np.ndarray, labels: np.ndarray):
 
 def validate_abstract(document: dict) -> bool:
     abstract_list = document.get("abstract")
+    abstract = " ".join(abstract_list)
     if not isinstance(abstract_list, list) or not all(isinstance(item, str) for item in abstract_list):
         logger.debug("Skipping document with invalid abstract: %s", document.get("workId"))
         return False
-    return len(" ".join(abstract_list)) >= 150
+
+    if len(abstract) < 150:
+        logger.debug("Skipping document with short abstract: %s", document.get("workId"))
+        return False
+
+    return True
 
 
 def check_args(args: argparse.Namespace):
