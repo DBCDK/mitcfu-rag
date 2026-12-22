@@ -11,7 +11,7 @@ Abtract base class for embedders, and huggingface implementation
 
 from abc import ABC, abstractmethod
 import numpy as np
-from sentence_transformers.SentenceTransformer import SentenceTransformer
+from sentence_transformers import SentenceTransformer
 
 
 __all__ = ["Embedder", "HuggingfaceEmbedder"]

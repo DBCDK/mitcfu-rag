@@ -13,8 +13,8 @@ maintainers = [
 dependencies = [
     "langchain-core",
     "langchain-text-splitters",
-    "langchain-community",
     "langchain-unstructured",
+    "pypdf",
     "langgraph",
     "scikit-learn",
     "numpy",
@@ -31,7 +31,6 @@ dependencies = [
     "openai",
     "requests",
     "faiss-cpu>=1.14.2",
-    "jq",
 ]
 
 [dependency-groups]

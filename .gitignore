@@ -30,6 +30,7 @@ develop/
 #Jupyter notebook for testing
 mitcfu-sandbox-file.ipynb
 custom-rag-sandbox.ipynb
+faiss-index-test.ipynb
 .conda_config
 
 #Example files
