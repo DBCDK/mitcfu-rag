@@ -1,15 +1,59 @@
 import requests
-import tempfile
 import os
+import io
+import json
 import logging
+from datetime import datetime
+from typing import Any
 from urllib.parse import urlparse
-from langchain_community.document_loaders import PyPDFLoader
-from langchain_community.document_loaders import TextLoader
-from langchain_community.document_loaders import JSONLoader
+from pypdf import PdfReader
+from langchain_core.documents import Document
 from langchain_unstructured.document_loaders import UnstructuredLoader
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
+
+
+def _normalize_pdf_metadata(raw_metadata: dict[str, Any]) -> dict[str, Any]:
+    """Normalize pypdf document info into flat, lowercase metadata keys.
+
+    Mirrors the behaviour previously provided by langchain_community's PyPDFLoader:
+    keys lose their leading "/" and are lowercased, PDF dates ("D:YYYYmmddHHMMSS+HH'MM'")
+    are converted to ISO 8601 and string values are stripped.
+    """
+    metadata: dict[str, Any] = {}
+    for key, value in raw_metadata.items():
+        if type(value) not in (str, int):
+            value = str(value)
+        key = key.lstrip("/").lower()
+        if key in ("creationdate", "moddate"):
+            try:
+                metadata[key] = datetime.strptime(value.replace("'", ""), "D:%Y%m%d%H%M%S%z").isoformat("T")
+            except ValueError:
+                metadata[key] = value
+        elif isinstance(value, str):
+            metadata[key] = value.strip()
+        else:
+            metadata[key] = value
+    return metadata
+
+
+def _load_pdf(pdf_source: str | io.BytesIO, source: str) -> list[Document]:
+    """Load a PDF (path or in-memory bytes) into one Document per page."""
+    reader = PdfReader(pdf_source)
+    doc_metadata = _normalize_pdf_metadata(
+        {"producer": "PyPDF", "creator": "PyPDF", "creationdate": ""} | dict(reader.metadata or {})
+    ) | {"source": source, "total_pages": len(reader.pages)}
+
+    documents = []
+    for page_number, page in enumerate(reader.pages):
+        documents.append(
+            Document(
+                page_content=page.extract_text(extraction_mode="plain").strip(),
+                metadata=doc_metadata | {"page": page_number, "page_label": reader.page_labels[page_number]},
+            )
+        )
+    return documents
 
 
 class GenericParser:
@@ -19,7 +63,7 @@ class GenericParser:
         self.allowed_domains = allowed_domains
 
     @staticmethod
-    def extract_metadata(JED_dict: dict, _: int) -> dict:
+    def extract_metadata(JED_dict: dict) -> dict:
         try:
             title = JED_dict.get("titles", {}).get("main", [None])[0]
             material_type = JED_dict.get("materialTypes", [{}])[0].get("general", {}).get("display")
@@ -71,18 +115,7 @@ class GenericParser:
                 )
                 return []
 
-            with tempfile.NamedTemporaryFile(delete=False, suffix=".pdf") as tmp_file:
-                tmp_file.write(response.content)
-                tmp_path = tmp_file.name
-
-            loader = PyPDFLoader(file_path=tmp_path)
-            documents = loader.load()
-            os.remove(tmp_path)
-
-            for doc in documents:
-                doc.metadata["source"] = url
-
-            return documents
+            return _load_pdf(io.BytesIO(response.content), source=url)
 
         except Exception as e:
             logger.info(f"Failed to load from {url}: {e}")
@@ -90,9 +123,7 @@ class GenericParser:
 
     def _load_pdf_from_path(self, path) -> list:
         try:
-            loader = PyPDFLoader(file_path=path)
-            documents = loader.load()
-            return documents
+            return _load_pdf(path, source=path)
 
         except Exception as e:
             logger.info(f"Failed to load from {path}: {e}")
@@ -100,9 +131,9 @@ class GenericParser:
 
     def _load_txt_from_path(self, path) -> list:
         try:
-            loader = TextLoader(file_path=path)
-            documents = loader.load()
-            return documents
+            with open(path, encoding="utf-8") as f:
+                text = f.read()
+            return [Document(page_content=text, metadata={"source": str(path)})]
 
         except Exception as e:
             logger.info(f"Failed to load from {path}: {e}")
@@ -112,22 +143,17 @@ class GenericParser:
         try:
             filename = os.path.basename(JED_path)
             filename_without_json = os.path.splitext(filename)[0]
-            jq_schema_and_filekey = f'.["{filename_without_json}"]'  # .abstract | join(" ")'
-            loader = JSONLoader(
-                file_path=JED_path,
-                jq_schema=jq_schema_and_filekey,
-                content_key='.abstract | join(" ")',
-                is_content_key_jq_parsable=True,
-                metadata_func=self.extract_metadata,
-                text_content=False,
-            )
-            documents = loader.load()
 
-            file_url = f"https://mitcfu.dk/MaterialeInfo/?faust={filename_without_json}"
-            for doc in documents:
-                doc.metadata["source"] = file_url
+            with open(JED_path, encoding="utf-8") as f:
+                JED_dict = json.load(f)[filename_without_json]
 
-            return documents
+            # The abstract is a list of strings, which is joined into the text to be embedded.
+            page_content = " ".join(JED_dict["abstract"])
+
+            metadata = self.extract_metadata(JED_dict)
+            metadata["source"] = f"https://mitcfu.dk/MaterialeInfo/?faust={filename_without_json}"
+
+            return [Document(page_content=page_content, metadata=metadata)]
 
         except Exception as e:
             logger.info(f"Failed to load from {JED_path}: {e}")

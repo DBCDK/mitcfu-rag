@@ -6,15 +6,15 @@ build-backend = "setuptools.build_meta"
 name = "mitcfu-rag"
 version = "0.1.0"
 description = "Chatbot to MitCFU"
-requires-python = ">= 3.11"
+requires-python = ">= 3.12"
 maintainers = [
     { name = "ai", email = "ai@dbc.dk" }
 ]
 dependencies = [
     "langchain-core",
     "langchain-text-splitters",
-    "langchain-community",
     "langchain-unstructured",
+    "pypdf",
     "langgraph",
     "scikit-learn",
     "numpy",
@@ -31,7 +31,6 @@ dependencies = [
     "openai",
     "requests",
     "faiss-cpu>=1.14.2",
-    "jq",
 ]
 
 [dependency-groups]
@@ -43,7 +42,7 @@ dev = [
     "streamlit",
 ]
 dbc = [
-    "dbc-data",
+    "dbc-data>=0.3.802",
     "dbc_pyutils",
 ]
 
