@@ -1,19 +1,13 @@
 version = 1
 revision = 5
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 resolution-markers = [
     "python_full_version >= '3.14' and sys_platform == 'win32'",
     "python_full_version >= '3.14' and sys_platform == 'emscripten'",
     "python_full_version >= '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.14' and sys_platform == 'win32'",
+    "python_full_version < '3.14' and sys_platform == 'emscripten'",
+    "python_full_version < '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 
 [manifest]
@@ -55,8 +49,7 @@ version = "1.18.4"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 dependencies = [
     { name = "mako" },
-    { name = "sqlalchemy", version = "1.4.54", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }, marker = "python_full_version < '3.12'" },
-    { name = "sqlalchemy", version = "2.0.50", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }, marker = "python_full_version >= '3.12'" },
+    { name = "sqlalchemy" },
     { name = "typing-extensions" },
 ]
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/cb6/e1fd84b6174ab/alembic-1.18.4.tar.gz", hash = "sha256:cb6e1fd84b6174ab8dbb2329f86d631ba9559dd78df550b57804d607672cedbc" }
@@ -117,14 +110,6 @@ version = "0.31.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/c98/9386c83940bfb/asyncpg-0.31.0.tar.gz", hash = "sha256:c989386c83940bfbd787180f2b1519415e2d3d6277a70d9d0f0145ac73500735" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/eee/690960e8ab850/asyncpg-0.31.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:eee690960e8ab85063ba93af2ce128c0f52fd655fdff9fdb1a28df01329f031d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/265/7204552b75f82/asyncpg-0.31.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:2657204552b75f8288de08ca60faf4a99a65deef3a71d1467454123205a88fab" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a42/9e842a3a4b4ea/asyncpg-0.31.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a429e842a3a4b4ea240ea52d7fe3f82d5149853249306f7ff166cb9948faa46c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c08/07be46c32c963/asyncpg-0.31.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:c0807be46c32c963ae40d329b3a686356e417f674c976c07fa49f1b30303f109" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e5d/5098f63beeae9/asyncpg-0.31.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:e5d5098f63beeae93512ee513d4c0c53dc12e9aa2b7a1af5a81cddf93fe4e4da" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/37f/c6c00a814e18e/asyncpg-0.31.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:37fc6c00a814e18eef51833545d1891cac9aa69140598bb076b4cd29b3e010b9" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5a4/af56edf82a701/asyncpg-0.31.0-cp311-cp311-win32.whl", hash = "sha256:5a4af56edf82a701aece93190cc4e094d2df7d33f6e915c222fb09efbb5afc24" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/480/c4befbdf079c1/asyncpg-0.31.0-cp311-cp311-win_amd64.whl", hash = "sha256:480c4befbdf079c14c9ca43c8c5e1fe8b6296c96f1f927158d4f1e750aacc047" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b44/c31e1efc1c151/asyncpg-0.31.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:b44c31e1efc1c15188ef183f287c728e2046abb1d26af4d20858215d50d91fad" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/0c8/9ccf741c06761/asyncpg-0.31.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:0c89ccf741c067614c9b5fc7f1fc6f3b61ab05ae4aaa966e6fd6b93097c7d20d" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/12b/3b2e39dc5470a/asyncpg-0.31.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:12b3b2e39dc5470abd5e98c8d3373e4b1d1234d9fbdedf538798b2c13c64460a" },
@@ -183,20 +168,6 @@ version = "5.2.3"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/b1f/68246685aa739/cachebox-5.2.3.tar.gz", hash = "sha256:b1f68246685aa739bbbd2734befb1465363a1e1042407c154feadb065f17a099" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/996/f49d04b234082/cachebox-5.2.3-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:996f49d04b234082530afcc650bdd00556afbebc19c6c0daaafb85950340cb3c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/23a/3300ebbb526fa/cachebox-5.2.3-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:23a3300ebbb526fa12ce6fa53699002f5fba6da23b4bbbaf8ba8b18a3f03e6b3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/79c/63ee1589364ca/cachebox-5.2.3-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:79c63ee1589364caa04c018405e625d2e44e0bf9994f2715b2f322075d8c45b6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ebd/0f8d4ebc3943c/cachebox-5.2.3-cp311-cp311-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:ebd0f8d4ebc3943c1ddcbbdc54f1a8ddf95505c862ed5731319cebd1eb98ae41" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/569/966efcc6309aa/cachebox-5.2.3-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:569966efcc6309aa7d774443e3513cdbb8671efae0158138ba2ebb7d8cc9d8ed" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/577/4d06f0da37dd5/cachebox-5.2.3-cp311-cp311-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:5774d06f0da37dd566239a4376d6ca8cf983d3e4c3228712ec22b4130f662f21" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ae5/bf8755bc66bcf/cachebox-5.2.3-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:ae5bf8755bc66bcf42e7ca5c42d703a041a7aaad58f9a0c3be54d5b1cefd2641" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/63f/061cc6a5ca70b/cachebox-5.2.3-cp311-cp311-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:63f061cc6a5ca70bbce2e6be0588fe2fee00a93a1b0581b1086d54b10288cdb6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/577/c781f18b559f4/cachebox-5.2.3-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:577c781f18b559f4dc9eea176c6aed008843ef4b8e045cf61bb519e09dccc9ef" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7f6/91e25572a3ddb/cachebox-5.2.3-cp311-cp311-musllinux_1_2_armv7l.whl", hash = "sha256:7f691e25572a3ddbb018e19d796f774713bd6b0f7ce9be2e71f6e18572de264a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/333/68adf86669c29/cachebox-5.2.3-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:33368adf86669c29b936fbae5d6219cf90aacd4b1db71dae2e23d584a8219cd6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/38c/e67b7b45713e4/cachebox-5.2.3-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:38ce67b7b45713e49459a09411d07f82de04022c04aecde6202cd32f934c2b1f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a7c/d2c81347063ab/cachebox-5.2.3-cp311-cp311-win32.whl", hash = "sha256:a7cd2c81347063ab6c512d0f569aeb5f75fc2dfe686c8486258ffd08052324f4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7e4/5798d6b969794/cachebox-5.2.3-cp311-cp311-win_amd64.whl", hash = "sha256:7e45798d6b969794840bb302857946d710ecb32af78dfcb3ab40f4e68ee7fdaf" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/09c/0340e9daa7b45/cachebox-5.2.3-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:09c0340e9daa7b4530801e5a570cb0c1a1ad941a85d245d360020d3986d0e787" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/f31/6275879262668/cachebox-5.2.3-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:f3162758792626685ec34950eedd565d015b115d0ff0d751d2716031fc32d51b" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/a18/9a780c3ccd7b9/cachebox-5.2.3-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:a189a780c3ccd7b9d157074ba6bf3e191e522b39abbdb590075111851f02d50d" },
@@ -267,19 +238,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/a42/4ffb8514a9cb4/cachebox-5.2.3-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:a424ffb8514a9cb49bacff7995b7c767625cb2239692bd6524245e8579e375cc" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/839/88dd8e9075ee8/cachebox-5.2.3-cp314-cp314t-win32.whl", hash = "sha256:83988dd8e9075ee837e8407e26db49a9944ae74924d5db57b477444d7d98622c" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/dbd/a6390fa5070a1/cachebox-5.2.3-cp314-cp314t-win_amd64.whl", hash = "sha256:dbda6390fa5070a19157ae35ab8066d3fe468634e0e9e21452c68ce7999c7d0c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c79/8cddfb780156d/cachebox-5.2.3-pp311-pypy311_pp73-macosx_10_12_x86_64.whl", hash = "sha256:c798cddfb780156db09d3d96ed5da4c2d5fc01dad4bc7b54db5b20c34f221926" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c8f/3de4afeb3fd72/cachebox-5.2.3-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:c8f3de4afeb3fd721620be3d02f2338bcbc3fdbd464ca14e1c474088c9669db0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b39/022c258872185/cachebox-5.2.3-pp311-pypy311_pp73-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:b39022c258872185327acffa9ad42d6bdf42f37d006d35c825a684eb5fa98d40" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5a0/599fb85dcb6df/cachebox-5.2.3-pp311-pypy311_pp73-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:5a0599fb85dcb6df9a86502435643fe90c793bbcd50b5d85217c70f2bc2e38fc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3cd/be8f1b7716a44/cachebox-5.2.3-pp311-pypy311_pp73-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:3cdbe8f1b7716a44dc82ef3a6830a612260c7379478cfa80804632e2e6252b8e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/783/d1b9a0b3c77c4/cachebox-5.2.3-pp311-pypy311_pp73-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:783d1b9a0b3c77c43e7ae331b9d6561ad75827e16b2484e2a6cc289ec4d392ee" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5c6/476a2a842906f/cachebox-5.2.3-pp311-pypy311_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:5c6476a2a842906fee782d92f8fbcb03ecfd22eecc39adb7fb5b047d7e1cf020" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/184/bbcfa1370415b/cachebox-5.2.3-pp311-pypy311_pp73-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:184bbcfa1370415b6d1f09e4fb74ab697dac8df09f522aa217a2fac65f973744" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f89/df36b46f8f5e1/cachebox-5.2.3-pp311-pypy311_pp73-musllinux_1_2_aarch64.whl", hash = "sha256:f89df36b46f8f5e11c0c49701ec3cebddf51191f96afb7bb75c394faf3c1cbc8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/fb0/bdcd9e28686e3/cachebox-5.2.3-pp311-pypy311_pp73-musllinux_1_2_armv7l.whl", hash = "sha256:fb0bdcd9e28686e3b91d5210c843542858f0f10de151181aee27a7978fe4992e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/519/6f0d2c2f99c92/cachebox-5.2.3-pp311-pypy311_pp73-musllinux_1_2_i686.whl", hash = "sha256:5196f0d2c2f99c92ddf0d2c37803ff90509d14a5df211b7754feb8b61ffd8740" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/736/71850d8c3634a/cachebox-5.2.3-pp311-pypy311_pp73-musllinux_1_2_x86_64.whl", hash = "sha256:73671850d8c3634ab217398c83715d3feb52589ec97bd8e2f4d22e472741ea48" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/70c/718f6bb77e6ba/cachebox-5.2.3-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:70c718f6bb77e6ba142b9a055b81ce85412a0c0e5e82a154489b45e6f91d09ec" },
 ]
 
 [[package]]
@@ -324,22 +282,6 @@ version = "3.4.7"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/ae8/9db9e5f98a11a/charset_normalizer-3.4.7.tar.gz", hash = "sha256:ae89db9e5f98a11a4bf50407d4363e7b09b31e55bc117b4f7d80aab97ba009e5" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/764/1bb8895e77f92/charset_normalizer-3.4.7-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:7641bb8895e77f921102f72833904dcd9901df5d6d72a2ab8f31d04b7e51e4e7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/202/389074300232b/charset_normalizer-3.4.7-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:202389074300232baeb53ae2569a60901f7efadd4245cf3a3bf0617d60b439d7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/30b/8d1d8c52a48c2/charset_normalizer-3.4.7-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:30b8d1d8c52a48c2c5690e152c169b673487a2a58de1ec7393196753063fcd5e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/532/bc9bf33a68613/charset_normalizer-3.4.7-cp311-cp311-manylinux2014_s390x.manylinux_2_17_s390x.manylinux_2_28_s390x.whl", hash = "sha256:532bc9bf33a68613fd7d65e4b1c71a6a38d7d42604ecf239c77392e9b4e8998c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2fe/249cb4651fd12/charset_normalizer-3.4.7-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:2fe249cb4651fd12605b7288b24751d8bfd46d35f12a20b1ba33dea122e690df" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/65b/cd23054beab4d/charset_normalizer-3.4.7-cp311-cp311-manylinux_2_31_armv7l.whl", hash = "sha256:65bcd23054beab4d166035cabbc868a09c1a49d1efe458fe8e4361215df40265" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/08e/721811161356f/charset_normalizer-3.4.7-cp311-cp311-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:08e721811161356f97b4059a9ba7bafb23ea5ee2255402c42881c214e173c6b4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e06/0d01aec0a910b/charset_normalizer-3.4.7-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:e060d01aec0a910bdccb8be71faf34e7799ce36950f8294c8bf612cba65a2c9e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/38c/0109396c4cfc5/charset_normalizer-3.4.7-cp311-cp311-musllinux_1_2_armv7l.whl", hash = "sha256:38c0109396c4cfc574d502df99742a45c72c08eff0a36158b6f04000043dbf38" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1c2/a768fdd44ee4a/charset_normalizer-3.4.7-cp311-cp311-musllinux_1_2_ppc64le.whl", hash = "sha256:1c2a768fdd44ee4a9339a9b0b130049139b8ce3c01d2ce09f67f5a68048d477c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1a8/7ca9d5df6fe46/charset_normalizer-3.4.7-cp311-cp311-musllinux_1_2_riscv64.whl", hash = "sha256:1a87ca9d5df6fe460483d9a5bbf2b18f620cbed41b432e2bddb686228282d10b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d63/5aab80466bc95/charset_normalizer-3.4.7-cp311-cp311-musllinux_1_2_s390x.whl", hash = "sha256:d635aab80466bc95771bb78d5370e74d36d1fe31467b6b29b8b57b2a3cd7d22c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ae1/96f021b5e7c78/charset_normalizer-3.4.7-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:ae196f021b5e7c78e918242d217db021ed2a6ace2bc6ae94c0fc596221c7f58d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/adb/2597b42873567/charset_normalizer-3.4.7-cp311-cp311-win32.whl", hash = "sha256:adb2597b428735679446b46c8badf467b4ca5f5056aae4d51a19f9570301b1ad" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/8e3/85e4267ab7687/charset_normalizer-3.4.7-cp311-cp311-win_amd64.whl", hash = "sha256:8e385e4267ab76874ae30db04c627faaaf0b509e1ccc11a95b3fc3e83f855c00" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d4a/48e5b3c2a489f/charset_normalizer-3.4.7-cp311-cp311-win_arm64.whl", hash = "sha256:d4a48e5b3c2a489fae013b7589308a40146ee081f6f509e047e0e096084ceca1" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/eca/9705049ad3c73/charset_normalizer-3.4.7-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:eca9705049ad3c7345d574e3510665cb2cf844c2f2dcfe675332677f081cbd46" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/617/8f72c5508bfc5/charset_normalizer-3.4.7-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:6178f72c5508bfc5fd446a5905e698c6212932f25bcdd4b47a757a50605a90e2" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/e14/21b502d83040e/charset_normalizer-3.4.7-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:e1421b502d83040e6d7fb2fb18dff63957f720da3d77b2fbd3187ceb63755d7b" },
@@ -434,11 +376,6 @@ version = "2.14.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/34e/fddfd06766d11/confluent_kafka-2.14.0.tar.gz", hash = "sha256:34efddfd06766d1153d10a70c23a98f6035e253a906db8ed04cb0249fc3b0fd2" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/21c/5ce6f388a5bd5/confluent_kafka-2.14.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:21c5ce6f388a5bd5d8f102026250faa528694cf7cf71fb6a1b321dad27874c1c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2ea/eabe10c44f8b4/confluent_kafka-2.14.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:2eaeabe10c44f8b4c0b879602e804548f2c49eae9e5d40a6d88e372c4c876810" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/163/f30cfe49f56d8/confluent_kafka-2.14.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:163f30cfe49f56d85d208ddf6db50a64cb4156d85ff0d5925cbf53c9c1ff5229" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c86/583d81b71c097/confluent_kafka-2.14.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:c86583d81b71c097e7fb9b2b7e45aa7e3f43cf23308319e0d6bd6eede3027732" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/74a/9af680de1aab2/confluent_kafka-2.14.0-cp311-cp311-win_amd64.whl", hash = "sha256:74a9af680de1aab2a701c3a4645275374f556cabbf559fa569450fe4f8c61e25" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/737/b63f2389c9d63/confluent_kafka-2.14.0-cp312-cp312-macosx_10_9_x86_64.whl", hash = "sha256:737b63f2389c9d63f3da0923681aa95abad1cb2f96b10f38192ef19ab727c883" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/161/0aa31880c874b/confluent_kafka-2.14.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:1610aa31880c874bfa3351d898d6e6cdbfab2a0f9443598fd64425bbc815cb06" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/9cc/a8929bbc3d68a/confluent_kafka-2.14.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:9cca8929bbc3d68a3299b21239c48def860f04e4661c7a59efe3104ecaea0e08" },
@@ -464,8 +401,6 @@ dependencies = [
     { name = "cuda-pathfinder" },
 ]
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c58/79712accf6e14/cuda_bindings-13.3.1-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:c5879712accf6e14bb01aa5e67440eb84998b8d104b509cc7a6dc0b8f656a474" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/044/36a9364059c84/cuda_bindings-13.3.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:04436a9364059c84b8f9636f359eccda1cf814341f5b670c71d80d2f79dbc708" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/c78/55c4868aabc0c/cuda_bindings-13.3.1-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:c7855c4868aabc0cfae28abbe83d56734bdfbd08f08fc234ac1912a12858bf49" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/e32/d08f71ebcdf00/cuda_bindings-13.3.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:e32d08f71ebcdf00f0f41eab2eb37e8da94c8ed411cc9f7f7a019ce6b34abe3a" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/9ef/b21c1ee64981e/cuda_bindings-13.3.1-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9efb21c1ee64981e184b9e0ba5eb3179e5ba3d4b51665a6cb52b8ef3d01a7cbf" },
@@ -542,59 +477,18 @@ wheels = [
 
 [[package]]
 name = "dbc-data"
-version = "0.3.693"
+version = "0.3.802"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
-resolution-markers = [
-    "python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-]
 dependencies = [
     { name = "asyncpg" },
     { name = "confluent-kafka" },
-    { name = "dbc-pyutils", version = "0.2.296", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" } },
+    { name = "dbc-pyutils" },
     { name = "deepdiff" },
     { name = "jsonlines" },
     { name = "lxml" },
     { name = "marisa-trie" },
+    { name = "meteorjson", extra = ["orjson"] },
     { name = "numpy" },
-    { name = "orjson" },
-    { name = "pandas" },
-    { name = "psycopg2-binary" },
-    { name = "python-dateutil" },
-    { name = "requests" },
-    { name = "sqlitedict" },
-    { name = "tqdm" },
-]
-wheels = [
-    { url = "https://devpi.dbccloud.dk/dbc/packages/+f/e9c/41243b56648dc/dbc_data-0.3.693-py3-none-any.whl", hash = "sha256:e9c41243b56648dc627763c58e5a53e70fe892bd279caf838a301c508c29d890" },
-]
-
-[[package]]
-name = "dbc-data"
-version = "0.3.758"
-source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
-resolution-markers = [
-    "python_full_version >= '3.14' and sys_platform == 'win32'",
-    "python_full_version >= '3.14' and sys_platform == 'emscripten'",
-    "python_full_version >= '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-]
-dependencies = [
-    { name = "asyncpg" },
-    { name = "confluent-kafka" },
-    { name = "dbc-pyutils", version = "0.2.354", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" } },
-    { name = "deepdiff" },
-    { name = "jsonlines" },
-    { name = "lxml" },
-    { name = "marisa-trie" },
-    { name = "numpy" },
-    { name = "orjson" },
     { name = "pandas" },
     { name = "psycopg2-binary" },
     { name = "python-dateutil" },
@@ -604,50 +498,13 @@ dependencies = [
     { name = "tqdm" },
 ]
 wheels = [
-    { url = "https://devpi.dbccloud.dk/dbc/packages/+f/f15/c6db6791f9522/dbc_data-0.3.758-py3-none-any.whl", hash = "sha256:f15c6db6791f952277e29d840187b9e476a3a5ee1537d3427ab331476cf2ca8c" },
-]
-
-[[package]]
-name = "dbc-pyutils"
-version = "0.2.296"
-source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
-resolution-markers = [
-    "python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-]
-dependencies = [
-    { name = "alembic" },
-    { name = "pandas" },
-    { name = "parameterized" },
-    { name = "prometheus-client" },
-    { name = "psycopg2-binary" },
-    { name = "requests" },
-    { name = "requests-futures" },
-    { name = "simplejson" },
-    { name = "sqlalchemy", version = "1.4.54", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" } },
-    { name = "tornado" },
-    { name = "tqdm" },
-]
-wheels = [
-    { url = "https://devpi.dbccloud.dk/dbc/packages/+f/7fa/974d849106926/dbc_pyutils-0.2.296-py3-none-any.whl", hash = "sha256:7fa974d849106926c15e4139b36540e2fa6f05084eed205e88d38a5cba7fdd74" },
+    { url = "https://devpi.dbccloud.dk/dbc/packages/+f/508/b1f8015f5bfab/dbc_data-0.3.802-py3-none-any.whl", hash = "sha256:508b1f8015f5bfab490d4faef9654eced3212bc469c80c94d938dd7d95130fad" },
 ]
 
 [[package]]
 name = "dbc-pyutils"
 version = "0.2.354"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
-resolution-markers = [
-    "python_full_version >= '3.14' and sys_platform == 'win32'",
-    "python_full_version >= '3.14' and sys_platform == 'emscripten'",
-    "python_full_version >= '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-]
 dependencies = [
     { name = "alembic" },
     { name = "fastapi" },
@@ -660,7 +517,7 @@ dependencies = [
     { name = "requests" },
     { name = "requests-futures" },
     { name = "simplejson" },
-    { name = "sqlalchemy", version = "2.0.50", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" } },
+    { name = "sqlalchemy" },
     { name = "tornado" },
     { name = "tqdm" },
     { name = "uvicorn", extra = ["standard"] },
@@ -701,6 +558,15 @@ wheels = [
 ]
 
 [[package]]
+name = "distro"
+version = "1.9.0"
+source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/2fa/77c6fd8940f11/distro-1.9.0.tar.gz", hash = "sha256:2fa77c6fd8940f116ee1d6b94a2f90b13b5ea8d019b98bc8bafdcabcdd9bdbed" }
+wheels = [
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7bf/fd925d65168f8/distro-1.9.0-py3-none-any.whl", hash = "sha256:7bffd925d65168f85027d8da9af6bddab658135b840670a223589bc0c8ef02b2" },
+]
+
+[[package]]
 name = "faiss-cpu"
 version = "1.14.2"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
@@ -713,7 +579,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/6ba/528b5803fe520/faiss_cpu-1.14.2-cp310-abi3-macosx_15_0_x86_64.whl", hash = "sha256:6ba528b5803fe5206bbb38e6ea2c537de0d1482a47c5765982af4e4a48c135e2" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b34/0c33212351f04/faiss_cpu-1.14.2-cp310-abi3-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:b340c33212351f04d4f167cb7b22c9e756705a634d3b7b58987651f3ba1f6217" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/ec4/784d9a14973f2/faiss_cpu-1.14.2-cp310-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ec4784d9a14973f2eead3a3480e6d14e74253b234e2c12717d4319f21dfadfcd" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a9d/81699ff3ae6e2/faiss_cpu-1.14.2-cp311-cp311-win_amd64.whl", hash = "sha256:a9d81699ff3ae6e25244efda48c52e406963bbce16d5754073725c14620885c6" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/292/124ba3d2bbeed/faiss_cpu-1.14.2-cp312-cp312-win_amd64.whl", hash = "sha256:292124ba3d2bbeed920ef8519451cfba0f139b77db1607170cffbe68dc72e604" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/d81/857f1fcf6c5dc/faiss_cpu-1.14.2-cp313-cp313-win_amd64.whl", hash = "sha256:d81857f1fcf6c5dc76f75b35112158f731aeb7804ca971c51d74edf6e9b1b8c7" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b73/6813d853d3669/faiss_cpu-1.14.2-cp314-cp314-win_amd64.whl", hash = "sha256:b736813d853d36693f7b5affdc8788adfa73efa2f45ac6493c8ce2cbb2584f19" },
@@ -759,14 +624,6 @@ version = "3.5.1"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/5a5/6aeb7d5d9cc4b/greenlet-3.5.1.tar.gz", hash = "sha256:5a56aeb7d5d9cc4b3a735efb5095bd4b4f6f0e4f93e5ca876d0e2315137b7829" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/73f/78f9b9f0a5c06/greenlet-3.5.1-cp311-cp311-macosx_11_0_universal2.whl", hash = "sha256:73f78f9b9f0a5c06e5c946ba1e8e36f5114923b6be109ee618c54f079c3ea14f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a0c/bed8bb44e23c5/greenlet-3.5.1-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a0cbed8bb44e23c5b199f888f4e4ce096b45ad9f25ff74a7ad0213875e936bb2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a20/3a8bd0acb0701/greenlet-3.5.1-cp311-cp311-manylinux_2_24_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:a203a8bd0acb0701653d3bbb26e404854a68674139ed5cbb778830f42b09bb33" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/8a2/71fcd66c74615/greenlet-3.5.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8a271fcd66c74615cda6a964fda3f304267a12e50a084472218a39bb0376f563" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ded/7b068c7c31c1a/greenlet-3.5.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:ded7b068c7c31c1a8657d4fd42d886b3e051ae29f88b80c5ff9d502257b0f071" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d09/32b81d72f552d/greenlet-3.5.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:d0932b81d72f552ded9d810d00021b64d89f2195a91ce115b893f943b7a4ab3c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/88e/300d136eac057/greenlet-3.5.1-cp311-cp311-win_amd64.whl", hash = "sha256:88e300d136eac057b2397aa1cfd7328b4c87c7eb66a09c7bc6a1292234db474e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/cc6/ab7e555c8a112/greenlet-3.5.1-cp311-cp311-win_arm64.whl", hash = "sha256:cc6ab7e555c8a112ad3a76e368e86e12a2754bcae1652a5602e133ec7b635523" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/fa4/f98af3a528f0c/greenlet-3.5.1-cp312-cp312-macosx_11_0_universal2.whl", hash = "sha256:fa4f98af3a528f0c3fd592a26df7f376f93329c8f4d987f6bb979057af8bf5e2" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/ffe/a73584b216150/greenlet-3.5.1-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:ffea73584b216150eab159b6d12348fb253e68757974de1e2c40d8a318ac89ed" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/107/2b4f9edcc1e19/greenlet-3.5.1-cp312-cp312-manylinux_2_24_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:1072b4f9edcc1e192d9283a66a3e68d6b84c561de33a83d7858beb9ba1effe10" },
@@ -889,13 +746,6 @@ version = "0.8.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/6b2/a32f18d97e16e/httptools-0.8.0.tar.gz", hash = "sha256:6b2a32f18d97e16e90827d7a819ffa8dbd8cc245fc4e1fa9d1095b54ef4bd999" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ed3/77e64805bdba4/httptools-0.8.0-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:ed377e64805bdba4943c82717333f8f8603a13b09aff9cead2717c6c817fb168" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/951/8c406d7b310f0/httptools-0.8.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:9518c406d7b310f05adb1a37f80acabac40504a575d7c0da6d3e365c695ac20d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/572/78e6fa0424c42/httptools-0.8.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:57278e6fa0424c42a8a3e454828ab4f0aff27b40cddf9679579b98c6dce6a376" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/bbb/8caadb2b742d2/httptools-0.8.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:bbb8caadb2b742d293169d2b458b5c001ef70e3158704aa3d3ef9597624c5d1d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/52d/d695b865fe96d/httptools-0.8.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:52dd695b865fe96d9d2b16b64a895f3f57bf3cb064e8383cd3b5713a069e8085" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/20b/4aac66ff65f7d/httptools-0.8.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:20b4aac66ff65f7db06a375808b78f42a94970aa22e826b3cb2b43eb09174124" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a1b/4c8e7a489a0d7/httptools-0.8.0-cp311-cp311-win_amd64.whl", hash = "sha256:a1b4c8e7a489a0d750d91894e9a8cdc295838f1924c0ca903ae993456fddec07" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/880/490234c10f70a/httptools-0.8.0-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:880490234c10f70a9830743097e8958d6e4b9f5a0ffc24515023afeef984054d" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/593/1891fb7b441b8/httptools-0.8.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:5931891fb7b441b8a3853cf1b85c82c903defce084dd5f6771ca46e31bf862c5" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b15/fc622b0f869d1/httptools-0.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:b15fc622b0f869d19207c4089a501d9bcc63ca5e071ffdd2f03f922df882dcb2" },
@@ -948,7 +798,7 @@ source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 dependencies = [
     { name = "anyio", marker = "sys_platform != 'emscripten'" },
     { name = "httpcore2", marker = "sys_platform != 'emscripten'" },
-    { name = "httpx2-jsfetch", marker = "python_full_version >= '3.12' and sys_platform == 'emscripten'" },
+    { name = "httpx2-jsfetch", marker = "sys_platform == 'emscripten'" },
     { name = "idna" },
     { name = "truststore", marker = "sys_platform != 'emscripten'" },
     { name = "typing-extensions", marker = "python_full_version < '3.13'" },
@@ -1042,20 +892,6 @@ version = "0.16.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/7b2/4c3492c5f4f84/jiter-0.16.0.tar.gz", hash = "sha256:7b24c3492c5f4f84a37946ad9cf504910cf6a782d6a4e0689b6673c5894b4a1c" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/67f/ddeda1688f0cc/jiter-0.16.0-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:67fddeda1688f0cce2d2ae83ccf8a80f79936f2d2997d6cc2261f82fdb54a4d3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c90/c0f63df322be9/jiter-0.16.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:c90c0f63df322be920eda6ce622e3083d8906ba267f8220fe7873213b8b4430e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/64c/0203212098470/jiter-0.16.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:64c0203212098470032aabcde9356fc168f377aade3e43def61dfe17e92f2037" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/122/88303c9844e61/jiter-0.16.0-cp311-cp311-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:12288303c9844e61e1651d02a9a6f6633e47d39f897d6991d1427161ce6b746e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5cf/109d010b4b05a/jiter-0.16.0-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:5cf109d010b4b05a105afb3d43be36a21322d345ad3111e13d15f680afef0e5b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/62c/1b7fe1f77925a/jiter-0.16.0-cp311-cp311-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:62c1b7fe1f77925acf5af68b6140b8810fa87dfd4dc0a9c8568ec2fa2a10429c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/859/7d23c87f59294/jiter-0.16.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:8597d23c87f59294f83bcb6229b9ed1fccee13dbba967b46930d2f1759466fee" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/312/6a5dbad564019/jiter-0.16.0-cp311-cp311-manylinux_2_31_riscv64.whl", hash = "sha256:3126a5dbad56401989ac769aca0cb56005bfb3e2366eea0ca99d1a91c3c1ee03" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c4b/4717bdb35ae45/jiter-0.16.0-cp311-cp311-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:c4b4717bdb35ae456f831a6b08d01880fff399887a6bbc526a583a406e484eea" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/adf/f21bc78edfe08/jiter-0.16.0-cp311-cp311-musllinux_1_1_aarch64.whl", hash = "sha256:adff21bc78edfe086c15eb495b900306076de378dc2337c132401fc39bd79c91" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/dab/907db06fc5936/jiter-0.16.0-cp311-cp311-musllinux_1_1_x86_64.whl", hash = "sha256:dab907db06fc593645e73109acf4581ba5b548897d28b9348dc41ddc8343b2d3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/560/b2cf3fb03240c/jiter-0.16.0-cp311-cp311-win32.whl", hash = "sha256:560b2cf3fb03240cd34f27409a238547488708f05b7c3924f571a60422251ec7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e43/1cfc9caf44c1d/jiter-0.16.0-cp311-cp311-win_amd64.whl", hash = "sha256:e431cfc9caf44c1d5459ff77d4e64cbf85fddb6a35dad836a15c6a9ec23087c1" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2a8/e9e39cf083016/jiter-0.16.0-cp311-cp311-win_arm64.whl", hash = "sha256:2a8e9e39cf083016137aa5cadafe3188adc2ba6ba1fbf1e5d18889ad3e9ad056" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/67c/3bc1760f8c99d/jiter-0.16.0-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:67c3bc1760f8c99d805dcab4e644027142a53b1d5d861f18780ebdbd5d40b72a" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/5af/7780e4a26bd7d/jiter-0.16.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:5af7780e4a26bd7d0d989592bf9ef12ebf806b74ab709223ecca37c749872ea9" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/d5b/f78d0e05e45cf/jiter-0.16.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:d5bf78d0e05e45cfdd66558893938d59afe3d1b1a824a202039b20e607d25a72" },
@@ -1112,10 +948,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/de5/ba8763e56b793/jiter-0.16.0-cp314-cp314t-win32.whl", hash = "sha256:de5ba8763e56b793561f43bed197c9ea55776daa5e9a6b91eed68a909bc9cdbf" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b8a/3f9a6008048fe/jiter-0.16.0-cp314-cp314t-win_amd64.whl", hash = "sha256:b8a3f9a6008048fe9def7bf465180564a6e458047d2ce499149cfbe73c3ae9db" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/0fa/25b09b13075c4/jiter-0.16.0-cp314-cp314t-win_arm64.whl", hash = "sha256:0fa25b09b13075c46f5bc174f2690525a925a4fc2f7c82969a2bbabff22386ce" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/850/ccb1d7eedb420/jiter-0.16.0-graalpy311-graalpy242_311_native-macosx_10_12_x86_64.whl", hash = "sha256:850ccb1d7eedb4200f4014b1c0e8a577de114fc3cd88faad646dcc9bc4bb12ad" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e34/e97bda77eb632/jiter-0.16.0-graalpy311-graalpy242_311_native-macosx_11_0_arm64.whl", hash = "sha256:e34e97bda77eb63242a410243c071e28ac7e0d8c0948c5ee658498690a4b2f2f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b7d/c85ea77d4abba/jiter-0.16.0-graalpy311-graalpy242_311_native-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:b7dc85ea77d4abbae8bad0d3538678aedee75bceec4e2f6c8dfb1c74772e5aa5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/17c/a7fae79f6d99c/jiter-0.16.0-graalpy311-graalpy242_311_native-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:17ca7fae79f6d99cd9a042b75f917eaada7b895cfc7dd2ee3a16089dcaec7a85" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/f17/d61a28b4b3e0e/jiter-0.16.0-graalpy312-graalpy250_312_native-macosx_10_12_x86_64.whl", hash = "sha256:f17d61a28b4b3e0e3e2ba98490c70501403b4d196f78732439160e7fd3678127" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/96e/38eea538c8ddf/jiter-0.16.0-graalpy312-graalpy250_312_native-macosx_11_0_arm64.whl", hash = "sha256:96e38eea538c8ddf853a35727c7be0741c76c13f04148ac5c116222f50ece3b3" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/d28/4fb8d94d5855d/jiter-0.16.0-graalpy312-graalpy250_312_native-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:d284fb8d94d5855d60c44fefcab4bf966f1da6fada73992b01f6f0c9bc0c6702" },
@@ -1193,10 +1025,13 @@ wheels = [
 
 [[package]]
 name = "langchain-core"
-version = "1.4.0"
+version = "1.9.6"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 dependencies = [
+    { name = "certifi" },
+    { name = "httpx" },
     { name = "jsonpatch" },
+    { name = "jsonpointer" },
     { name = "langchain-protocol" },
     { name = "langsmith" },
     { name = "packaging" },
@@ -1206,21 +1041,21 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "uuid-utils" },
 ]
-sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/1dc/341eed802ed9c/langchain_core-1.4.0.tar.gz", hash = "sha256:1dc341eed802ed9c117c0df3923c991e5e9e226571e5725c194eeb5bd93d1a7f" }
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/da9/ae579615a3b4f/langchain_core-1.9.6.tar.gz", hash = "sha256:da9ae579615a3b4fc03f98d8df7be08d5889efad06a08eb9fc96ab2020fb62ec" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/23c/bbdb46e38ddd1/langchain_core-1.4.0-py3-none-any.whl", hash = "sha256:23cbbdb46e38ddd1dd5247e6167e96013eae74bea4c5949c550809970a9e565c" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d9e/a6c5c1740cebb/langchain_core-1.9.6-py3-none-any.whl", hash = "sha256:d9ea6c5c1740cebb045b0f9d7bf05108d751ffcc97864ace27de62507048d275" },
 ]
 
 [[package]]
 name = "langchain-protocol"
-version = "0.0.16"
+version = "0.0.22"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 dependencies = [
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/806/c7cdd951b1c4f/langchain_protocol-0.0.16.tar.gz", hash = "sha256:806c7cdd951b1c4f692fa40fce60821ff0f221d4360e27673ddf2c2b99c2b7ff" }
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/612/67bc9f478c9df/langchain_protocol-0.0.22.tar.gz", hash = "sha256:61267bc9f478c9df35ccdafd9fdf556b2698435232d59def54b3809bb02585bb" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/365/8c142c5d0fb3a/langchain_protocol-0.0.16-py3-none-any.whl", hash = "sha256:3658c142c5d0fb3a023a4be442ce4c15c6d626aab6135eb79a76dc64ad19c3c3" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d26/4998a507b7353/langchain_protocol-0.0.22-py3-none-any.whl", hash = "sha256:d264998a507b735320c15a7b366051cbf41e21f771bea1b03a911f2c58af02e7" },
 ]
 
 [[package]]
@@ -1250,7 +1085,7 @@ wheels = [
 
 [[package]]
 name = "langgraph"
-version = "1.2.2"
+version = "1.3.6"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 dependencies = [
     { name = "langchain-core" },
@@ -1260,69 +1095,76 @@ dependencies = [
     { name = "pydantic" },
     { name = "xxhash" },
 ]
-sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/f54/a98458976b3ff/langgraph-1.2.2.tar.gz", hash = "sha256:f54a98458976b3ff0774683867df125fb52d8dbedeb2441d0b0656a51331cee5" }
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/4e9/efa2168ce3e94/langgraph-1.3.6.tar.gz", hash = "sha256:4e9efa2168ce3e9412f3f407c6c684d8a0356225a479a04f2359a41e377bb181" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0a8/51bf4ba5939c5/langgraph-1.2.2-py3-none-any.whl", hash = "sha256:0a851bf4ba5939c5474a2fd57e6b439b5315283e254e42943bd392c2d71a5e03" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/089/16aa216b6da82/langgraph-1.3.6-py3-none-any.whl", hash = "sha256:08916aa216b6da82669f1e4d733633ab32248398696c43eb60a0148c175b03d7" },
 ]
 
 [[package]]
 name = "langgraph-checkpoint"
-version = "4.1.1"
+version = "4.4.2"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 dependencies = [
     { name = "langchain-core" },
     { name = "ormsgpack" },
 ]
-sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/6c2/bdb530c91f91d/langgraph_checkpoint-4.1.1.tar.gz", hash = "sha256:6c2bdb530c91f91d7d9c1bd100925d0fc4f498d418c17f3587d1526279482a25" }
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/7d2/ed8f29b3432ce/langgraph_checkpoint-4.4.2.tar.gz", hash = "sha256:7d2ed8f29b3432cec5051bb6980ba0c317849abd00e720f1b3ef81ba5e8fd680" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/25d/29144b0828272/langgraph_checkpoint-4.1.1-py3-none-any.whl", hash = "sha256:25d29144b082827218e7bc3f1e9b0566a4bb007895cd6cc26f66a8428739f56e" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/fa1/db23d1c475487/langgraph_checkpoint-4.4.2-py3-none-any.whl", hash = "sha256:fa1db23d1c4754875950dc8a9b26b8848ce85737011f29a187a5011e047b63c6" },
 ]
 
 [[package]]
 name = "langgraph-prebuilt"
-version = "1.1.0"
+version = "1.2.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 dependencies = [
     { name = "langchain-core" },
     { name = "langgraph-checkpoint" },
 ]
-sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/3c5/79cf6eed2d17f/langgraph_prebuilt-1.1.0.tar.gz", hash = "sha256:3c579cf6eed2d17f9c157c2d0fcaddcd8688524e7022d3b22b37a3bf4589d528" }
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/be8/1b0cc2784ab3d/langgraph_prebuilt-1.2.0.tar.gz", hash = "sha256:be81b0cc2784ab3d67be52e3c1d63bcaceaff96d8545f67891b80ed4e90cf601" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/51e/311747d755b75/langgraph_prebuilt-1.1.0-py3-none-any.whl", hash = "sha256:51e311747d755b751d5c6b39b0c1446124d3a7643d2515017e6714b323508fc9" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a79/f2561fe4731c7/langgraph_prebuilt-1.2.0-py3-none-any.whl", hash = "sha256:a79f2561fe4731c71b406a68be92d6379e8937a7946e3c4f19b146d58ba6179e" },
 ]
 
 [[package]]
 name = "langgraph-sdk"
-version = "0.3.15"
+version = "0.4.17"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 dependencies = [
     { name = "httpx" },
-    { name = "orjson" },
+    { name = "langchain-core" },
+    { name = "langchain-protocol" },
+    { name = "meteorjson" },
+    { name = "websockets" },
 ]
-sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/29e/805003d2c6e29/langgraph_sdk-0.3.15.tar.gz", hash = "sha256:29e805003d2c6e296823dd71992610976fd0428cefaa8b3304fd91f2247037de" }
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/aab/5b3e41c06c98f/langgraph_sdk-0.4.17.tar.gz", hash = "sha256:aab5b3e41c06c98f3d5e226506f7acb8605e88386c1c5289e57c51e5d425d4fa" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/383/8773acf7456d1/langgraph_sdk-0.3.15-py3-none-any.whl", hash = "sha256:3838773acf7456d158165385d49f48f1e856f28b56ccd99ea139a8f27004815d" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e73/b9e9bc5724fd7/langgraph_sdk-0.4.17-py3-none-any.whl", hash = "sha256:e73b9e9bc5724fd721a39cfe7e4cb8f2d9660595e2c6eb59bb878d271e725561" },
 ]
 
 [[package]]
 name = "langsmith"
-version = "0.8.8"
+version = "0.18.2"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 dependencies = [
-    { name = "httpx" },
-    { name = "orjson", marker = "platform_python_implementation != 'PyPy'" },
+    { name = "anyio" },
+    { name = "distro" },
+    { name = "httpx2" },
+    { name = "meteorjson", marker = "platform_python_implementation != 'PyPy'" },
     { name = "packaging" },
     { name = "pydantic" },
     { name = "requests" },
     { name = "requests-toolbelt" },
+    { name = "sniffio" },
+    { name = "typing-extensions" },
     { name = "uuid-utils" },
     { name = "websockets" },
     { name = "xxhash" },
     { name = "zstandard" },
 ]
-sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/9d0/0e54f54d833c1/langsmith-0.8.8.tar.gz", hash = "sha256:9d00e54f54d833c1914003527ff03ad0364741034330da72f0adbeaba852b6cf" }
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/ecc/1bf3518153a44/langsmith-0.18.2.tar.gz", hash = "sha256:ecc1bf3518153a445e76380699470c3b8a3c60a7e9908e72d638403b02ed7dfd" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9d6/0d724c0d187c0/langsmith-0.8.8-py3-none-any.whl", hash = "sha256:9d60d724c0d187c036e184b3ffdf9fa5c6822aa0bb88144a5fb898e79be645af" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/120/85357910e4380/langsmith-0.18.2-py3-none-any.whl", hash = "sha256:12085357910e4380220bb053cea2fa67269d11fe37fb2bfe2e3eb7c2740b8237" },
 ]
 
 [[package]]
@@ -1343,22 +1185,6 @@ version = "6.1.1"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/ba9/6ae44888e0185/lxml-6.1.1.tar.gz", hash = "sha256:ba96ae44888e0185281e937633a743ea90d5a196c6000f82565ebb0580012d40" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/53b/7d2b7a10b1c35/lxml-6.1.1-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:53b7d2b7a10b1c35c0a5e21e9224accf60c1bbfba523990732e521b2b73adef2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ff3/f333630ab4802/lxml-6.1.1-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:ff3f333630ab480244a1bff72043e511a91eb22e7595dead8653ee5612dd8f3d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a4b/bea04c97f6d78/lxml-6.1.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:a4bbea04c97f6d78a48e3fbc1cb9116d2780b1b39e03a23f6eb9b603fd61f510" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/db1/d75f6617a49c1/lxml-6.1.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:db1d75f6617a49c1c01bc7023713e0ff59ab32c9579ae62a7674c0e34f3b0b0a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3a1/2689be69a28dd/lxml-6.1.1-cp311-cp311-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:3a12689be69a28ddaa0ab99a5a1137da2afd5f8f16df7b5680b66f616d3eda1d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/18b/73c339ae29b90/lxml-6.1.1-cp311-cp311-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:18b73c339ae29b90fd2d06e58ebd555a751bde9cd6bbd36cc0281b9a2c94e9d8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/752/d3bbfe874715c/lxml-6.1.1-cp311-cp311-manylinux_2_28_i686.whl", hash = "sha256:752d3bbfe874715ccd0aec7f88d7fc623c0f1fd7aa7b3238a084e017bad2a009" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/6b1/761fbf9ec984e/lxml-6.1.1-cp311-cp311-manylinux_2_31_armv7l.whl", hash = "sha256:6b1761fbf9ec984e2e9d9c589ef5f5fd684b7c19f92aadd567a26c5224958db6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d68/0fbcb768404c6/lxml-6.1.1-cp311-cp311-manylinux_2_38_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:d680fbcb768404c601ecb43519ecd8461f6954cb11c06a78962f666832ccfca8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/162/af1091cd785f2/lxml-6.1.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:162af1091cd785f2f27e62d3547ae9bc58ec5c86dd314d67021fd02463708d83" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e93/08ff8241c532d/lxml-6.1.1-cp311-cp311-musllinux_1_2_armv7l.whl", hash = "sha256:e9308ff8241c532df3f3e570f9a5aeed6c853f888512ba4b75638d7c11c95ef6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5f6/994074ebae6ff/lxml-6.1.1-cp311-cp311-musllinux_1_2_riscv64.whl", hash = "sha256:5f6994074ebae6ffb04447268e37dc16edc304f9859cf91acb86e0af6c1b395c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/80c/2dfadb855da47/lxml-6.1.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:80c2dfadb855da477cf73373ad29a333535dedb9b12bad02c9814c8e2b43bf08" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/30a/89d3ac8faec00/lxml-6.1.1-cp311-cp311-win32.whl", hash = "sha256:30a89d3ac8faec007453fb541f3f46807eeec88edd5826f6e3fe001752a2c621" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/abb/efa31eee84842/lxml-6.1.1-cp311-cp311-win_amd64.whl", hash = "sha256:abbefa31eee84842140f67acef1c828e28bba8bbf0c3bc6e5492a9af88152c28" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/dcb/292aa7fe485ce/lxml-6.1.1-cp311-cp311-win_arm64.whl", hash = "sha256:dcb292aa7fe485ceff7af4f92e46c5af397daec5dff64871a528f0fc47a3cc5b" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/104/c09bda8d2a562/lxml-6.1.1-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:104c09bda8d2a562824c0e319d0768ce26a779b7601e0931d33b09b53c392ef7" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/25c/6997a9a534e01/lxml-6.1.1-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:25c6997a9a534e016695a0ba06b2f07945de682731ff01065b6d5a4474179da1" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/c92/1ba5c51e4e9f6/lxml-6.1.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:c921ba5c51e4e9f63b8b00267d06566e1f63407408a0496da2d1d0bfc819c7fc" },
@@ -1431,12 +1257,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/649/dda677cf3bd6a/lxml-6.1.1-cp314-cp314t-win32.whl", hash = "sha256:649dda677cf3bd6ac9ae14007ba0c824ded8ce5808b53fc7431d9140399118c1" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/793/033d6c5cdf33a/lxml-6.1.1-cp314-cp314t-win_amd64.whl", hash = "sha256:793033d6c5cdf33a573f910d9bea14ef8f5771820411d118da8e1182edb53d5e" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/58b/b955caba94e46/lxml-6.1.1-cp314-cp314t-win_arm64.whl", hash = "sha256:58bb955caba94e467d2a96da17660d2d704e0675894cba21ab8a775b8621fd1c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/310/33dc34636ea6b/lxml-6.1.1-pp311-pypy311_pp73-macosx_10_15_x86_64.whl", hash = "sha256:31033dc34636ea6b7d5cc11b1ddbda78a14de858ba9d3e1ed4b69a3085bc521e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/389/3c14c4b6ac5b2/lxml-6.1.1-pp311-pypy311_pp73-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:3893c14c4b6ac5b2d54ba8cf03e99fe5104e592de491f19bd6b82756c09f8004" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c07/da4cebf6889f0/lxml-6.1.1-pp311-pypy311_pp73-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:c07da4cebf6889f03ebac8d238f62318e29f495de0aa18a51ea14e61ae907e2e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f6f/0ce10945fab9c/lxml-6.1.1-pp311-pypy311_pp73-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:f6f0ce10945fab9c4c06ce14e22af9059d1a87493a9af4501a5b0b9187e21cf2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f88/44cd288697c64/lxml-6.1.1-pp311-pypy311_pp73-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:f8844cd288697c6425c9beba919302241e3278871dc6519515e72b04e987abcf" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ed2/1202aec73cda4/lxml-6.1.1-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:ed21202aec73cda4d55d1ce57b389aadb90ffb044e6cd1080b8347efe1b1ec84" },
 ]
 
 [[package]]
@@ -1457,15 +1277,6 @@ version = "1.4.1"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/44c/e3bdbeb7c950d/marisa_trie-1.4.1.tar.gz", hash = "sha256:44ce3bdbeb7c950d463e460184fc3e18702df9ef0edb826bac672fd789fb1d20" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/579/d1498e6b9e8f1/marisa_trie-1.4.1-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:579d1498e6b9e8f139b36601d2ea35e9239e849ff1615f3c3fc8df8ce4d3a936" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3a6/404610eca835c/marisa_trie-1.4.1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:3a6404610eca835cf179c4407bcaa00d7acfbf3fd7aafcc1413d3adc262b554c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/284/ff4b2a63f00e1/marisa_trie-1.4.1-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:284ff4b2a63f00e175c7fe88d18c23a556c988ce705eb8e15a65e60ad7f86a98" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/29e/b718078431518/marisa_trie-1.4.1-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:29eb718078431518d13037830c50023333721b146ca58eb78889aabfa60f4c33" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3ac/478766ff9381f/marisa_trie-1.4.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:3ac478766ff9381f1bc18f39f694388f64c20cfa8cb2b308e41ece2b4ce05467" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f70/24c2cb001442f/marisa_trie-1.4.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:f7024c2cb001442fe04b9720be105bbe01ff2d7f357b70fa44d42272abf7da1f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c05/9562d5aea86bf/marisa_trie-1.4.1-cp311-cp311-win32.whl", hash = "sha256:c059562d5aea86bf623a2c440b8595a86c0de553ca96986e4d36f25d07570d5b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c74/606bd7e0066f2/marisa_trie-1.4.1-cp311-cp311-win_amd64.whl", hash = "sha256:c74606bd7e0066f20cf7187de44c955ba3b4ce85159a43f8cd8b0ee982ea4c4c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/59a/5c286329a5def/marisa_trie-1.4.1-cp311-cp311-win_arm64.whl", hash = "sha256:59a5c286329a5defa33c40cce1f16c9829e4128b57ecc851ac32a7d1071913d5" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/639/64dedbf49ef0d/marisa_trie-1.4.1-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:63964dedbf49ef0d17cb32d368f13ec71ca0ec026976b1cc24cb6a993d05752a" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/87e/65dff37d1b9ed/marisa_trie-1.4.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:87e65dff37d1b9edea7bc7a8e935c851ec4934f2e56071a4501ce8db97b579a4" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/7be/d50d39ff1391a/marisa_trie-1.4.1-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:7bed50d39ff1391a67b9383a7f3c458a1a0cb40fe8dd16952f813fbf8939eeff" },
@@ -1531,17 +1342,6 @@ version = "3.0.3"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/722/695808f4b6457/markupsafe-3.0.3.tar.gz", hash = "sha256:722695808f4b6457b320fdc131280796bdceb04ab50fe1795cd540799ebe1698" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1cc/7ea17a6824959/markupsafe-3.0.3-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:1cc7ea17a6824959616c525620e387f6dd30fec8cb44f649e31712db02123dad" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4bd/4cd07944443f5/markupsafe-3.0.3-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:4bd4cd07944443f5a265608cc6aab442e4f74dff8088b0dfc8238647b8f6ae9a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/6b5/420a1d9450023/markupsafe-3.0.3-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:6b5420a1d9450023228968e7e6a9ce57f65d148ab56d2313fcd589eee96a7a50" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0bf/2a864d67e76e5/markupsafe-3.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:0bf2a864d67e76e5c9a34dc26ec616a66b9888e25e7b9460e1c76d3293bd9dbf" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/bc5/1efed119bc9cf/markupsafe-3.0.3-cp311-cp311-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:bc51efed119bc9cfdf792cdeaa4d67e8f6fcccab66ed4bfdd6bde3e59bfcbb2f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/068/f375c472b3e7a/markupsafe-3.0.3-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:068f375c472b3e7acbe2d5318dea141359e6900156b5b2ba06a30b169086b91a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7be/7b61bb172e1ed/markupsafe-3.0.3-cp311-cp311-musllinux_1_2_riscv64.whl", hash = "sha256:7be7b61bb172e1ed687f1754f8e7484f1c8019780f6f6b0786e76bb01c2ae115" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f9e/130248f4462aa/markupsafe-3.0.3-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:f9e130248f4462aaa8e2552d547f36ddadbeaa573879158d721bbd33dfe4743a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0db/14f5dafddbb6d/markupsafe-3.0.3-cp311-cp311-win32.whl", hash = "sha256:0db14f5dafddbb6d9208827849fad01f1a2609380add406671a26386cdf15a19" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/de8/a88e63464af58/markupsafe-3.0.3-cp311-cp311-win_amd64.whl", hash = "sha256:de8a88e63464af587c950061a5e6a67d3632e36df62b986892331d4620a35c01" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3b5/62dd9e9ea93f1/markupsafe-3.0.3-cp311-cp311-win_arm64.whl", hash = "sha256:3b562dd9e9ea93f13d53989d23a7e775fdfd1066c33494ff43f5418bc8c58a5c" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/d53/197da72cc091b/markupsafe-3.0.3-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:d53197da72cc091b024dd97249dfc7794d6a56530370992a5e1a08983ad9230e" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/187/2df69a4de6aea/markupsafe-3.0.3-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:1872df69a4de6aead3491198eaf13810b565bdbeec3ae2dc8780f14458ec73ce" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/3a7/e8ae81ae39e62/markupsafe-3.0.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:3a7e8ae81ae39e62a41ec302f972ba6ae23a5c5396c8e60113e9066ef893da0d" },
@@ -1609,6 +1409,75 @@ wheels = [
 ]
 
 [[package]]
+name = "meteorjson"
+version = "3.13.0"
+source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/0e8/8f4df859e8858/meteorjson-3.13.0.tar.gz", hash = "sha256:0e88f4df859e88580cda521e9c84a22260f35cddd94fe9be91b2938e6ba35cdd" }
+wheels = [
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ade/f511d3b753ea6/meteorjson-3.13.0-cp312-cp312-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl", hash = "sha256:adef511d3b753ea6653d4dc6085baafd00d7ac42f61f75d45f02ce0a027d7157" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/329/33980118ebd33/meteorjson-3.13.0-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:32933980118ebd33ecf54400c893d72837d8db6e59a11da4dec8887bb45f40ae" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5cb/4b32a622e6f07/meteorjson-3.13.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:5cb4b32a622e6f07a97792dfc81bc7cc8a1cbb2dfb71da63d9ddf396ea81e16c" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ca4/684478b1972fe/meteorjson-3.13.0-cp312-cp312-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:ca4684478b1972fe65bd63a1476cda7bebc188014ed762bbcfeeb34f192c0e7b" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2ce/bda4463266ab9/meteorjson-3.13.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:2cebda4463266ab9fa4cb7d6131412c4d3f3e99575a324b26e14648a8c7f196d" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/90e/db9bb77ab8f78/meteorjson-3.13.0-cp312-cp312-manylinux_2_35_armv7l.whl", hash = "sha256:90edb9bb77ab8f78241b93a52d3d47c5bc76452f868dc37e8a3be7ae78053131" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e39/b95e4eed2e224/meteorjson-3.13.0-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:e39b95e4eed2e224b30f2a508c295421464acfa2e043f56af45e534a6309cbb3" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/23f/ead6e3783f312/meteorjson-3.13.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:23fead6e3783f312b206bdec6e25b4726f58dd8cc8802d535c5d2c3013a037d1" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/aee/3dda894be7da0/meteorjson-3.13.0-cp312-cp312-win32.whl", hash = "sha256:aee3dda894be7da06407d45d922e2fb4f8286a8ebd9e83895d90b6a0304990a7" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/afa/7a165b7ff59b0/meteorjson-3.13.0-cp312-cp312-win_amd64.whl", hash = "sha256:afa7a165b7ff59b0956ba78b7ec71362ea59d0242bd84715832b17d77e4fe877" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1fc/bc60f62a93dee/meteorjson-3.13.0-cp312-cp312-win_arm64.whl", hash = "sha256:1fcbc60f62a93deeb6c3facc1f4f23dcf74ab59c231806bb39c7ea6309074ac7" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1b5/7e566337a20cd/meteorjson-3.13.0-cp313-cp313-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl", hash = "sha256:1b57e566337a20cde86a738d702b86974e74fbb31130e1a1909b7156b984851a" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e28/2425a596c044f/meteorjson-3.13.0-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:e282425a596c044f06d34b416157067225c6ff898bfd80822af2691036cb4870" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/86f/7f639c3a4cb3f/meteorjson-3.13.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:86f7f639c3a4cb3f11e03a6c217b879b808d452fb67f28547edbe7f4aaf63f7d" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/481/075527171f1bc/meteorjson-3.13.0-cp313-cp313-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:481075527171f1bc2519efb0a8a2a7560300a395e7b0a7329207481427d51196" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/060/c6f30fbd96e94/meteorjson-3.13.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:060c6f30fbd96e9413ff34a5320c3074b50e8624c4e5521c01f02579773c0eaf" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/862/c7d8f6915f2b9/meteorjson-3.13.0-cp313-cp313-manylinux_2_35_armv7l.whl", hash = "sha256:862c7d8f6915f2b9ff38ba77d34877c7a3ae2f4f68b28d96d11dbe11a7fa2d7c" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a69/2575f00b7bc8a/meteorjson-3.13.0-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:a692575f00b7bc8ad59ec65666818152903641f269d39745276e9df160a23f9c" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a04/09455a0812b23/meteorjson-3.13.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:a0409455a0812b2350963a6de4348a1b52eb213937b0580e5ac15891b47d78fa" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/844/09861e31fbdfc/meteorjson-3.13.0-cp313-cp313-win32.whl", hash = "sha256:84409861e31fbdfce6699705a4235fdc6cf85ba09e8437d229a221fe0c8d248c" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/da3/c4f66f8423c66/meteorjson-3.13.0-cp313-cp313-win_amd64.whl", hash = "sha256:da3c4f66f8423c666a3ae182ef8280daf19879545e0317ab66b8562c8aeababf" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/34b/d740d7f22bf4e/meteorjson-3.13.0-cp313-cp313-win_arm64.whl", hash = "sha256:34bd740d7f22bf4e46ba5246c055eeca5374a56a4437bb8368eb6d7efb22e6ae" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/888/b25945f178b5b/meteorjson-3.13.0-cp314-cp314-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl", hash = "sha256:888b25945f178b5b00cc6a8020c01c6b88c6551ba9680efab875f468921329ef" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/051/26ca8ba5054cd/meteorjson-3.13.0-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:05126ca8ba5054cdcdaa86d63e6f09713c45b8259f89496a0d1f43a55fb07c7f" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f5e/d9133ed242a6c/meteorjson-3.13.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:f5ed9133ed242a6ccaf1eec93fec75c1041013d5668129734c180495571773fa" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/494/94b5bc1003cae/meteorjson-3.13.0-cp314-cp314-manylinux2014_i686.manylinux_2_17_i686.whl", hash = "sha256:49494b5bc1003caebda25ec50cbbe72f699be9ea8f5bce1ff9ebb891c6926b75" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c8e/024b2f490f69e/meteorjson-3.13.0-cp314-cp314-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:c8e024b2f490f69eae8cdcf7c1c6132bf832f091ff749b63e401daa60ae3312a" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b7a/a0c7d22999b3f/meteorjson-3.13.0-cp314-cp314-manylinux_2_35_armv7l.whl", hash = "sha256:b7aa0c7d22999b3f246a0c2a6ae2db62806feb9119a56879af30fd9724df16d6" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5e2/abc17e1140e47/meteorjson-3.13.0-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:5e2abc17e1140e4710bee5a16b18786efe1aba0f9e39d91483c7e3f625fd1728" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d71/243e10e89659e/meteorjson-3.13.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:d71243e10e89659e8f849e06ff347f743f7f92e0a06f14b21e126f3cc1e0c2da" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c32/62a34fb4fac3c/meteorjson-3.13.0-cp314-cp314-win32.whl", hash = "sha256:c3262a34fb4fac3c2f224ef28cfa22ddf6aa83ea303baea99f95a45a3f347d86" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/248/f93993de159a9/meteorjson-3.13.0-cp314-cp314-win_amd64.whl", hash = "sha256:248f93993de159a94f339d336876fc44b35135c7a8b79d6b360b93e32fdbf8e4" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/20f/9c7e4ef4225e8/meteorjson-3.13.0-cp314-cp314-win_arm64.whl", hash = "sha256:20f9c7e4ef4225e8dc72794eb1419b2ae3d762eb50f212f7a7992a00ac21bf4e" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/621/76f97e44ef217/meteorjson-3.13.0-cp315-cp315-macosx_10_15_universal2.macosx_10_15_x86_64.macosx_11_0_arm64.whl", hash = "sha256:62176f97e44ef2172d275ad8833eb81e1d2bc75e4e9a9ea1095c628d33d15179" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/db8/4305f9a20c290/meteorjson-3.13.0-cp315-cp315-macosx_15_0_arm64.whl", hash = "sha256:db84305f9a20c290e99232d2db34c6daca5660310d4c1536ddcc88d19b803497" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/44f/1fc8863935739/meteorjson-3.13.0-cp315-cp315-manylinux_2_28_aarch64.whl", hash = "sha256:44f1fc8863935739ede2acb75939872abb5a2859eadcfaae64aa0759b5a74169" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1ea/58bb77d9cfe01/meteorjson-3.13.0-cp315-cp315-manylinux_2_28_i686.whl", hash = "sha256:1ea58bb77d9cfe017a340919be2e650e52fd67469b95702674c2816eacbb77a5" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b93/192780113587c/meteorjson-3.13.0-cp315-cp315-manylinux_2_28_x86_64.whl", hash = "sha256:b93192780113587c9cfc1be12ffbf2461330d95d8e8ad5db5a36707463af660a" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/10d/93bfaa1a90ecd/meteorjson-3.13.0-cp315-cp315-manylinux_2_35_armv7l.whl", hash = "sha256:10d93bfaa1a90ecde0b2e8c857dbe6f66b6a347cefc78c82b14c779d8cfd05ee" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b47/2c25ef9d8362a/meteorjson-3.13.0-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:b472c25ef9d8362ad22b2da5575c0e70aec2f2c4b8ab82cef146e2d9bd180bd3" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/261/26f2938f5b6ec/meteorjson-3.13.0-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:26126f2938f5b6ece26eaa1c59da24b63a720152c121e6cab63cad076da03830" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/267/21df3ff7dfb6a/meteorjson-3.13.0-cp315-cp315-win32.whl", hash = "sha256:26721df3ff7dfb6abca8a00f3df246176f2a56d93e0fcc57608b941f15ca6789" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/865/e98b1bc9aa68c/meteorjson-3.13.0-cp315-cp315-win_amd64.whl", hash = "sha256:865e98b1bc9aa68cd7f5b82f21a411565f8f6f2faf9d9dfe033f73e8d93bfea9" },
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/28b/60c6c6b9fd417/meteorjson-3.13.0-cp315-cp315-win_arm64.whl", hash = "sha256:28b60c6c6b9fd417707c2bffd020780d737267446f2d3aa403c7c29e98fbec04" },
+]
+
+[package.optional-dependencies]
+orjson = [
+    { name = "meteorjson-orjson" },
+]
+
+[[package]]
+name = "meteorjson-orjson"
+version = "0.1.0"
+source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
+dependencies = [
+    { name = "meteorjson" },
+]
+sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/b43/973a9496bf1c3/meteorjson_orjson-0.1.0.tar.gz", hash = "sha256:b43973a9496bf1c36de33bd3a065e1031f2fc6e3c6779024d774e8c3ba02a652" }
+wheels = [
+    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a6f/b3a285d6a8388/meteorjson_orjson-0.1.0-py3-none-any.whl", hash = "sha256:a6fb3a285d6a8388b5aaf9de3ff721acedcb3b195a98c9767f4ede9998e6db40" },
+]
+
+[[package]]
 name = "mitcfu-rag"
 version = "0.1.0"
 source = { editable = "." }
@@ -1637,10 +1506,8 @@ dependencies = [
 
 [package.dev-dependencies]
 dbc = [
-    { name = "dbc-data", version = "0.3.693", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }, marker = "python_full_version < '3.12'" },
-    { name = "dbc-data", version = "0.3.758", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }, marker = "python_full_version >= '3.12'" },
-    { name = "dbc-pyutils", version = "0.2.296", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }, marker = "python_full_version < '3.12'" },
-    { name = "dbc-pyutils", version = "0.2.354", source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }, marker = "python_full_version >= '3.12'" },
+    { name = "dbc-data" },
+    { name = "dbc-pyutils" },
 ]
 dev = [
     { name = "pip-audit" },
@@ -1676,7 +1543,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dbc = [
-    { name = "dbc-data" },
+    { name = "dbc-data", specifier = ">=0.3.802" },
     { name = "dbc-pyutils" },
 ]
 dev = [
@@ -1702,15 +1569,6 @@ version = "1.1.2"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/3b6/0763c1373dd60/msgpack-1.1.2.tar.gz", hash = "sha256:3b60763c1373dd60f398488069bcdc703cd08a711477b5d480eecc9f9626f47e" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2e8/6a607e558d229/msgpack-1.1.2-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:2e86a607e558d22985d856948c12a3fa7b42efad264dca8a3ebbcfa2735d786c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/283/ae72fc89da59a/msgpack-1.1.2-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:283ae72fc89da59aa004ba147e8fc2f766647b1251500182fac0350d8af299c0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/61c/8aa3bd513d87c/msgpack-1.1.2-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:61c8aa3bd513d87c72ed0b37b53dd5c5a0f58f2ff9f26e1555d3bd7948fb7296" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/454/e29e186285d2e/msgpack-1.1.2-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:454e29e186285d2ebe65be34629fa0e8605202c60fbc7c4c650ccd41870896ef" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7bc/8813f88417599/msgpack-1.1.2-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:7bc8813f88417599564fafa59fd6f95be417179f76b40325b500b3c98409757c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/baf/ca952dc13907b/msgpack-1.1.2-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:bafca952dc13907bdfdedfc6a5f579bf4f292bdd506fadb38389afa3ac5b208e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/602/b6740e95ffc55/msgpack-1.1.2-cp311-cp311-win32.whl", hash = "sha256:602b6740e95ffc55bfb078172d279de3773d7b7db1f703b2f1323566b878b90e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d19/8d275222dc542/msgpack-1.1.2-cp311-cp311-win_amd64.whl", hash = "sha256:d198d275222dc54244bf3327eb8cbe00307d220241d9cec4d306d49a44e85f68" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/86f/8136dfa5c1163/msgpack-1.1.2-cp311-cp311-win_arm64.whl", hash = "sha256:86f8136dfa5c116365a8a651a7d7484b65b13339731dd6faebb9a0242151c406" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/70a/0dff9d1f8da25/msgpack-1.1.2-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:70a0dff9d1f8da25179ffcf880e10cf1aad55fdb63cd59c9a49a1b82290062aa" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/446/abdd8b94b55c8/msgpack-1.1.2-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:446abdd8b94b55c800ac34b102dffd2f6aa0ce643c55dfc017ad89347db3dbdb" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/c63/eea553c69ab05/msgpack-1.1.2-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:c63eea553c69ab05b6747901b97d620bb2a690633c77f23feb0c6a947a8a7b8f" },
@@ -1798,17 +1656,6 @@ version = "2.4.6"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/f3a/3570c4a2a1674/numpy-2.4.6.tar.gz", hash = "sha256:f3a3570c4a2a16746ac2c31a7c7c7b0c186b95ce902e33db6f28094ed7387dda" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/028/0e0356c0829a1/numpy-2.4.6-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:0280e0356c0829a18d9de1cb7eee50ec22ca639878d7240307ca0943d73cd2c4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/110/f8b71aacb688e/numpy-2.4.6-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:110f8b71aacb688ec69062bb7f6938a0f8acb01b7c1c4beb453c65b6d234584d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4cf/e66903cc32a99/numpy-2.4.6-cp311-cp311-macosx_14_0_arm64.whl", hash = "sha256:4cfe66903cc32a9921a6733d96b19bb6abf310397581bbad89c228f5abaf0ee8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/815/5154c7c691289/numpy-2.4.6-cp311-cp311-macosx_14_0_x86_64.whl", hash = "sha256:8155154c7c691289fe18f510b5d4657c68c67989f293f0535a91360392ff6538" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0ab/0a9c4ffb1a6d9/numpy-2.4.6-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:0ab0a9c4ffb1a6d95ef519fe4247dba8eb6b18ad93999f76b7f657039acabd47" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/89c/d468399cfd250/numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:89cd468399cfd2504718f0ba50e410dca55a170b61a02ad92bb18c8a65186e93" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c2d/37ab775314174/numpy-2.4.6-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:c2d37ab77531417474168eb79d6d80b14f821a966818505d03013d0833edb7a8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f40/7cb6b8e9d6d8c/numpy-2.4.6-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:f407cb6b8e9d6d8c626bc73c945db1706035af8fd632295547bf1c9e46d092d6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/dde/a102b48f9e339/numpy-2.4.6-cp311-cp311-win32.whl", hash = "sha256:ddea102b48f9e339f3948bf22040944184627a30fdf7f858667673b9c5f033c8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1e2/54a00cdf42b1e/numpy-2.4.6-cp311-cp311-win_amd64.whl", hash = "sha256:1e254a00cdf42b1e4d5b3d68d33af63268d41340d8885df2ab6470f2e1500147" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ed9/749eef4cbd126/numpy-2.4.6-cp311-cp311-win_arm64.whl", hash = "sha256:ed9749eef4cbd126da3dc1d6bcb3a57f5eb7ac6a6484146bdbf743f552dfc577" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/001/fbb8e08d942dd/numpy-2.4.6-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:001fbb8e08d942dd57599e781f2472269ee7f2755fae407b4f67b2f0b17da3f1" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/ebf/b099f8dcf083d/numpy-2.4.6-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:ebfb099f8dcf083deef3ac1ca4c1503f387cf76296fcb3816b66f5ecb5f54fdb" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/321/3d622a0283a39/numpy-2.4.6-cp312-cp312-macosx_14_0_arm64.whl", hash = "sha256:3213d622a0283a39a93d188f3cf72b26862df52fbb4ca3697f51705016523d41" },
@@ -1862,13 +1709,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/260/a5d70215b61ab/numpy-2.4.6-cp314-cp314t-win32.whl", hash = "sha256:260a5d70215b61ab4fadf5c7baacd64821842975eea312125ed3c39a6391b063" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/81a/1cca95ed5bb92/numpy-2.4.6-cp314-cp314t-win_amd64.whl", hash = "sha256:81a1cca95ed5bb92aa8b10dd2cdc9a0d3853a50fad926c28b5d7e8ea54389627" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/0c9/136e14ed34a9e/numpy-2.4.6-cp314-cp314t-win_arm64.whl", hash = "sha256:0c9136e14ed34a9e343a31c533d78a9813a69a3148332bce5e9821cb2f996e66" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/55c/ced7c52e98136/numpy-2.4.6-pp311-pypy311_pp73-macosx_10_15_x86_64.whl", hash = "sha256:55cced7c52e981362f708ad635198e97a752dfba412cc03c23bbf3bd8d5cd662" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d6d/a64deb6b8ed90/numpy-2.4.6-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:d6da64deb6b8ed903e7560180a92f2d804ee1ba5eeb849ac2748b8c1aba1f6d7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/68a/5124b13fa6cc2/numpy-2.4.6-pp311-pypy311_pp73-macosx_14_0_arm64.whl", hash = "sha256:68a5124b13fa6cc2086764a20005d30bc0548146f7f5322f02fce212ca14317f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/948/424b06129ce88/numpy-2.4.6-pp311-pypy311_pp73-macosx_14_0_x86_64.whl", hash = "sha256:948424b06129ce883307e8cff868c31396d8dc7630a59c61d70d98dbe70f222c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5db/bdb29840ca3d9/numpy-2.4.6-pp311-pypy311_pp73-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:5dbbdb29840ca3d91ee0fece42fc29278886d908280bfec0a5846c6f901a3eb0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/8ad/03c0965fb3c69/numpy-2.4.6-pp311-pypy311_pp73-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8ad03c0965fb3c692200e74d458ca28c1dbb4ce96f9a479a8aa041ad5fabca02" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/280/3abfebfc99004/numpy-2.4.6-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:2803abfebfc990042cd494d8ce2d5f82e9d847af6d35ec486923aa19dbad5e73" },
 ]
 
 [[package]]
@@ -2050,88 +1890,11 @@ wheels = [
 ]
 
 [[package]]
-name = "orjson"
-version = "3.11.9"
-source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
-sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/4fe/f17e1f8722c11/orjson-3.11.9.tar.gz", hash = "sha256:4fef17e1f8722c11587a6ef18e35902450221da0028e65dbaaa543619e68e48f" }
-wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f01/c4818b3fc9b0d/orjson-3.11.9-cp311-cp311-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:f01c4818b3fc9b0da8e096722a84318071eaa118df35f6ed2344da0e73a5444f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3eb/ca4179031ee71/orjson-3.11.9-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:3ebca4179031ee716ed076ffadc29428e900512f6fccee8614c9983157fcf19c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/48e/e05097750de0f/orjson-3.11.9-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:48ee05097750de0ff69ed5b7bbcf0732182fd57a24043dcc2a1da780a5ead3a5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a60/82706765a95a6/orjson-3.11.9-cp311-cp311-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:a6082706765a95a6680d812e1daf1c0cfe8adec7831b3ff3b625693f3b461b1c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/277/fefe9d76ee17e/orjson-3.11.9-cp311-cp311-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:277fefe9d76ee17eb14debf399e3533d4d63b5f677a4d3719eb763536af1f4bd" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/03d/b380e3780fa00/orjson-3.11.9-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:03db380e3780fa0015ed776a90f20e8e20bb11dde13b216ce19e5718e3dfba62" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/33d/7d766701847dc/orjson-3.11.9-cp311-cp311-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:33d7d766701847dc6729846362dc27895d2f2d2251264f9d10e7cb9878194877" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/147/302878da38710/orjson-3.11.9-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:147302878da387104b66bb4a8b0227d1d487e976ce41a8501916161072ed87b1" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/351/3550321f8c8c8/orjson-3.11.9-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:3513550321f8c8c811a7c3297b8a630e82dc08e4c10216d07703c997776236cd" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c5d/001196b89fa9c/orjson-3.11.9-cp311-cp311-musllinux_1_2_armv7l.whl", hash = "sha256:c5d001196b89fa9cf0a4ab79766cd835b991a166e4b621ba95089edc50c429ff" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/169/69c9d369c98eb/orjson-3.11.9-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:16969c9d369c98eb084889c6e4d2d39b77c7eb38ceccf8da2a9fff62ae908980" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/63e/0efbc991250c0/orjson-3.11.9-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:63e0efbc991250c0b3143488fa57d95affcabbfc63c99c48d625dd37779aafe2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/14e/d654580c1ed2b/orjson-3.11.9-cp311-cp311-win32.whl", hash = "sha256:14ed654580c1ed2bc217352ec82f91b047aef82951aa71c7f64e0dcb03c0e180" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/57e/a77fb70a448ce/orjson-3.11.9-cp311-cp311-win_amd64.whl", hash = "sha256:57ea77fb70a448ce87d18fca050193202a3da5e54598f6501ca5476fb66cfe02" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/19b/72ed11572a2ee/orjson-3.11.9-cp311-cp311-win_arm64.whl", hash = "sha256:19b72ed11572a2ee51a67a903afbe5af504f84ed6f529c0fe44b0ab3fb5cc697" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9ef/6fe90aadef185/orjson-3.11.9-cp312-cp312-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:9ef6fe90aadef185c7b128859f40beb24720b4ecea95379fc9000931179c3a49" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e5c/9b8f28e726e97/orjson-3.11.9-cp312-cp312-macosx_15_0_arm64.whl", hash = "sha256:e5c9b8f28e726e97d97696c826bc7bea5d71cecd63576dba92924a32c1961291" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/26a/473dbb4162108/orjson-3.11.9-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:26a473dbb4162108b27901492546f83c76fdcea3d0eadff00ae7a07e18dcce09" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/011/382e2a60fda9d/orjson-3.11.9-cp312-cp312-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:011382e2a60fda9d46f1cdee31068cfc52ffe952b587d683ec0463002802a0f4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c2d/3dc759490128c/orjson-3.11.9-cp312-cp312-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:c2d3dc759490128c5c1711a53eeaa8ee1d437fd0038ffd2b6008abf46db3f882" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d8e/a516b3726d190/orjson-3.11.9-cp312-cp312-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:d8ea516b3726d190e1b4297e6f4e7a8650347ae053868a18163b4dd3641d1fff" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/380/cdce7ba24989a/orjson-3.11.9-cp312-cp312-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:380cdce7ba24989af81d0a7013d0aaec5d0e2a21734c0e2681b1bc4f141957fe" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/be4/fa4f0af7fa189/orjson-3.11.9-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:be4fa4f0af7fa18951f7ab3fc2148e223af211bf03f59e1c6034ec3f97f21d61" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a8f/5f8bc7ce7d59f/orjson-3.11.9-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:a8f5f8bc7ce7d59f08d9f99fa510c06496164a24cb5f3d34537dbd9ca30132e2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4d7/fde5501b944f8/orjson-3.11.9-cp312-cp312-musllinux_1_2_armv7l.whl", hash = "sha256:4d7fde5501b944f83b3e665e1b31343ff6e154b15560a16b7130ea1e594a4206" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/cde/1a448023ba7d5/orjson-3.11.9-cp312-cp312-musllinux_1_2_i686.whl", hash = "sha256:cde1a448023ba7d5bb4c01c5afb48894380b5e4956e0627266526587ef4e535f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/71e/63adb0e1f1ed5/orjson-3.11.9-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:71e63adb0e1f1ed5d9e168f50a91ceb93ae6420731d222dc7da5c69409aa47aa" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2d0/57a602cdd19a0/orjson-3.11.9-cp312-cp312-win32.whl", hash = "sha256:2d057a602cdd19a0ad680417527c45b6961a095081c0f46fe0e03e304aac6470" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/59e/403b1cc5a676d/orjson-3.11.9-cp312-cp312-win_amd64.whl", hash = "sha256:59e403b1cc5a676da8eaf31f6254801b7341b3e29efa85f92b48d272637e77be" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9af/678d648835794/orjson-3.11.9-cp312-cp312-win_arm64.whl", hash = "sha256:9af678d6488357948f1f84c6cd1c1d397c014e1ae2f98ae082a44eb48f602624" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4ba/b1b2d6141fe7b/orjson-3.11.9-cp313-cp313-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:4bab1b2d6141fe7b32ae71dac905666ece4f94936efbfb13d55bb7739a3a6021" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/844/417969855fc7a/orjson-3.11.9-cp313-cp313-macosx_15_0_arm64.whl", hash = "sha256:844417969855fc7a41be124aafe83dc424592a7f77cd4501900c67307122b92c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ffe/02797b5e9f3a9/orjson-3.11.9-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:ffe02797b5e9f3a9d8292ddcd289b474ad13e81ad83cd1891a240811f1d2cb81" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0e4/eed3b20002304/orjson-3.11.9-cp313-cp313-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:0e4eed3b200023042814d2fc8a5d2e880f13b52e1ed2485e83da4f3962f7dc1a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/8af/f7da9952a5ad1/orjson-3.11.9-cp313-cp313-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:8aff7da9952a5ad1cef8e68017724d96c7b9a66e99e91d6252e1b133d67a7b10" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4d4/e98d6f3b8afed/orjson-3.11.9-cp313-cp313-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:4d4e98d6f3b8afed8bc8cd9718ec0cdf46661826beefb53fe8eafb37f2bf0362" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3a8/1d52442a7c99b/orjson-3.11.9-cp313-cp313-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:3a81d52442a7c99b3662333235b3adf96a1715864658b35bb797212be7bddb97" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4e3/9364e726a8fff/orjson-3.11.9-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:4e39364e726a8fff737309aff059ff67d8a8c8d5b677be7bb49a8b3e84b7e218" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4fd/66214623f1b17/orjson-3.11.9-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:4fd66214623f1b17501df9f0543bef0b833979ab5b6ded1e1d123222866aa8c9" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/8ec/c30f10465fa1e/orjson-3.11.9-cp313-cp313-musllinux_1_2_armv7l.whl", hash = "sha256:8ecc30f10465fa1e0ce13fd01d9e22c316e5053a719a8d915d4545a09a5ff677" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/97d/b4c94a7db398a/orjson-3.11.9-cp313-cp313-musllinux_1_2_i686.whl", hash = "sha256:97db4c94a7db398a5bd636273324f0b3fd58b350bbbac8bb380ceb825a9b40f4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9f7/8cf8fec5bd627/orjson-3.11.9-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:9f78cf8fec5bd627f4082b8dfeac7871b43d7f3274904492a43dab39f18a19a0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d40/87e5c0209a0a8/orjson-3.11.9-cp313-cp313-win32.whl", hash = "sha256:d4087e5c0209a0a8efe4de3303c234b9c44d1174161dcd851e8eea07c7560b32" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/051/b102c93b4f634/orjson-3.11.9-cp313-cp313-win_amd64.whl", hash = "sha256:051b102c93b4f634e89f3866b07b9a9a98915ada541f4ec30f177067b2694979" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/cce/9127885941bd2/orjson-3.11.9-cp313-cp313-win_arm64.whl", hash = "sha256:cce9127885941bd28f080cecf1f1d288336b7e0d812c345b08be88b572796254" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b6e/f1979adc4bc24/orjson-3.11.9-cp314-cp314-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:b6ef1979adc4bc243523f1a2ba91418030a8e29b0a99cbe7e0e2d6807d4dce6e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f36/b7f32c7c0db4a/orjson-3.11.9-cp314-cp314-macosx_15_0_arm64.whl", hash = "sha256:f36b7f32c7c0db4a719f1fc5824db4a9c6f8bd1a354debb91faf26ebf3a4c71e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/08f/4d8ebb44925c7/orjson-3.11.9-cp314-cp314-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:08f4d8ebb44925c794e535b2bebc507cebf32209df81de22ae285fb0d8d66de0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/6cc/7923789694fd5/orjson-3.11.9-cp314-cp314-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:6cc7923789694fd58f001cbcac7e47abc13af4d560ebbfcf3b41a8b1a0748124" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ea5/c46eb2d3af39e/orjson-3.11.9-cp314-cp314-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:ea5c46eb2d3af39e806b986f4b09d5c2706a1f5afde3cbf7544ce6616127173c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f5d/89a2ed90731df/orjson-3.11.9-cp314-cp314-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:f5d89a2ed90731df3be64bab0aa44f78bff39fdc9d71c291f4a8023aa46425b7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/25e/4aed0312d292c/orjson-3.11.9-cp314-cp314-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:25e4aed0312d292c09f61af25bba34e0b2c88546041472b09088c39a4d828af1" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/aae/a64f3f467d22e/orjson-3.11.9-cp314-cp314-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:aaea64f3f467d22e70eeed68bdccb3bc4f83f650446c4a03c59f2cba28a108db" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a02/8425d1b440c5d/orjson-3.11.9-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:a028425d1b440c5d92a6be1e1a020739dfe67ea87d96c6dbe828c1b30041728b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5b1/92c6cf397e445/orjson-3.11.9-cp314-cp314-musllinux_1_2_armv7l.whl", hash = "sha256:5b192c6cf397e4455b11523c5cf2b18ed084c1bbd61b6c0926344d2129481972" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ea4/07d4ccf5891d6/orjson-3.11.9-cp314-cp314-musllinux_1_2_i686.whl", hash = "sha256:ea407d4ccf5891d667d045fecae97a7a1e5e87b3b97f97ae1803c2e741130be0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5f6/3aaf97afd9f6d/orjson-3.11.9-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:5f63aaf97afd9f6dec5b1a68e1b8da12bfccb4cb9a9a65c3e0b6c847849e7586" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e30/ab17845bb9fa5/orjson-3.11.9-cp314-cp314-win32.whl", hash = "sha256:e30ab17845bb9fa54ccf67fa4f9f5282652d54faa6d17452f47d0f369d038673" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/32e/f5f4283a3be81/orjson-3.11.9-cp314-cp314-win_amd64.whl", hash = "sha256:32ef5f4283a3be81913947d19608eacb7c6608026851123790cd9cc8982af34b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/eeb/dbdeef0094e4f/orjson-3.11.9-cp314-cp314-win_arm64.whl", hash = "sha256:eebdbdeef0094e4f5aefa20dcd4eb2368ab5e7a3b4edea27f1e7b2892e009cf9" },
-]
-
-[[package]]
 name = "ormsgpack"
 version = "1.12.2"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/944/a2233640273be/ormsgpack-1.12.2.tar.gz", hash = "sha256:944a2233640273bee67521795a73cf1e959538e0dfb7ac635505010455e53b33" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/bd5/f4bf04c37888e/ormsgpack-1.12.2-cp311-cp311-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:bd5f4bf04c37888e864f08e740c5a573c4017f6fd6e99fa944c5c935fabf2dd9" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/34d/5b28b3570e9fe/ormsgpack-1.12.2-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:34d5b28b3570e9fed9a5a76528fc7230c3c76333bc214798958e58e9b79cc18a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/370/8693412c28f35/ormsgpack-1.12.2-cp311-cp311-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:3708693412c28f3538fb5a65da93787b6bbab3484f6bc6e935bfb77a62400ae5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/430/13a3f3e2e902e/ormsgpack-1.12.2-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:43013a3f3e2e902e1d05e72c0f1aeb5bedbb8e09240b51e26792a3c89267e181" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7c8/b1667a72cbba7/ormsgpack-1.12.2-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:7c8b1667a72cbba74f0ae7ecf3105a5e01304620ed14528b2cb4320679d2869b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/df6/961442140193e/ormsgpack-1.12.2-cp311-cp311-musllinux_1_2_armv7l.whl", hash = "sha256:df6961442140193e517303d0b5d7bc2e20e69a879c2d774316125350c4a76b92" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c6a/4c34ddef10964/ormsgpack-1.12.2-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:c6a4c34ddef109647c769d69be65fa1de7a6022b02ad45546a69b3216573eb4a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/736/70ed0375ecc30/ormsgpack-1.12.2-cp311-cp311-win_amd64.whl", hash = "sha256:73670ed0375ecc303858e3613f407628dd1fca18fe6ac57b7b7ce66cc7bb006c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c2b/e829954434e33/ormsgpack-1.12.2-cp311-cp311-win_arm64.whl", hash = "sha256:c2be829954434e33601ae5da328cccce3266b098927ca7a30246a0baec2ce7bd" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/7a2/9d09b64b9694b/ormsgpack-1.12.2-cp312-cp312-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:7a29d09b64b9694b588ff2f80e9826bdceb3a2b91523c5beae1fab27d5c940e7" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/0b3/9e629fd2e1c5b/ormsgpack-1.12.2-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:0b39e629fd2e1c5b2f46f99778450b59454d1f901bc507963168985e79f09c5d" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/958/dcb270d30a7cb/ormsgpack-1.12.2-cp312-cp312-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:958dcb270d30a7cb633a45ee62b9444433fa571a752d2ca484efdac07480876e" },
@@ -2194,14 +1957,6 @@ dependencies = [
 ]
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/696/a4a00a2a2a35d/pandas-3.0.3.tar.gz", hash = "sha256:696a4a00a2a2a35d4e5deb3fc946641b96c944f02230e4f76137fe35d806c4fc" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/455/f6f8139d42821/pandas-3.0.3-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:455f6f8139d4282188f526868dbc3c828470e88a3d9d59a891bd46a455f21b98" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4e1/5135e2ee5df10/pandas-3.0.3-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:4e15135e2ee5df1063313e2425ceef8ac0f4ae775893815b0923651b806a5639" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/05f/1f1752b8533ea/pandas-3.0.3-cp311-cp311-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:05f1f1752b8533ea03f7f39a9c15b1a058d067bb48f4748948e7a8691e0510f2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/8a1/e45c80cceb3b4/pandas-3.0.3-cp311-cp311-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8a1e45c80cceb3b4a21bc5939d52e8cbd8d9b7305309219d59e9754d9ce09e27" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/14d/a8316da4d0c5a/pandas-3.0.3-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:14da8316da4d0c5a77618425996bfb1248ca87fc2c1486e6fde4652bd18b5824" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a55/066a0505dae0b/pandas-3.0.3-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:a55066a0505dae0ba2b50a46637db34b46f9094c65c5d4800794ef6335010938" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/667/4ab18ad8c5780/pandas-3.0.3-cp311-cp311-win_amd64.whl", hash = "sha256:6674ab18ad8c57802867264b00e15e7bb904700cdd9046e3b2fa1fce237439ea" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5cc/09a68b3120e0f/pandas-3.0.3-cp311-cp311-win_arm64.whl", hash = "sha256:5cc09a68b3120e0f54870dede8287a7bb1fa463907e4fcec1ea77cab6179bf7a" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/fed/2ff7fd9779120/pandas-3.0.3-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:fed2ff7fd9779120e388e285fc029bd5cf9490cdd2e4166a9ee22c0e49a9ab09" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b16/8fc218fd80a6c/pandas-3.0.3-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:b168fc218fd80a6cbdbdbc1a97ddc7889ed057d7eb45f50d866ceab5f39904c4" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/038/3c72c75cdcca6/pandas-3.0.3-cp312-cp312-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:0383c72c75cdcca61a9e116e611143902dbfd08bff356829c2f6d1cf40a9ca8c" },
@@ -2258,15 +2013,6 @@ version = "13.0.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/cdc/d1ba258178f73/pillow-13.0.0.tar.gz", hash = "sha256:cdcd1ba258178f7356d74170c9a81ba4eab6a5d55748bc402a5a2a6fe6be3510" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/6f3/8f3f885a09caf/pillow-13.0.0-cp311-cp311-macosx_10_10_x86_64.whl", hash = "sha256:6f38f3f885a09cafc93fd667b1173a92f379e43785d635e7983c893f0da319fb" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/372/90fbef0c73e2d/pillow-13.0.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:37290fbef0c73e2d51d594eb78fded7dc7170d1c3ad0a890269e6fd8c8c4e061" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7c8/8c10dd432f3b3/pillow-13.0.0-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:7c88c10dd432f3b39ccdafc9ed81d0c21b8fd634502574da76d1bfa4fe2c76d0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a62/5df9a2a5597fa/pillow-13.0.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a625df9a2a5597fa5e5266e01aefc82604bb85d291e3547981e863560d75da6c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/10b/5019883c98f1d/pillow-13.0.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:10b5019883c98f1dd819ca48ffc6f33a91cee04948fe637c605f4345c7cafd6f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f39/1dc92a015c478/pillow-13.0.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:f391dc92a015c478745192fe4f2e120c2af2aba18d9fe0616341cbf537599806" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/6a0/920cb55df5a4d/pillow-13.0.0-cp311-cp311-win32.whl", hash = "sha256:6a0920cb55df5a4d3f6862964908078c0bd59332bdd1bcd20d14e8c70ef27cc5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d77/10eb676e9bb68/pillow-13.0.0-cp311-cp311-win_amd64.whl", hash = "sha256:d7710eb676e9bb68965cb045be0d333b4c0d7f9dfbaa7fbf121385b1588683d3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/12f/bb851cf323cc1/pillow-13.0.0-cp311-cp311-win_arm64.whl", hash = "sha256:12fbb851cf323cc19aac3eea1df5ad17b57e91e9fe3cfd06100dba7bb8208c13" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/67c/8d44ad89fa7eb/pillow-13.0.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:67c8d44ad89fa7eb88de5d6ef6199b1e03dd24974f85a67639fc8badb801fe79" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/fc4/81f742ccda20e/pillow-13.0.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:fc481f742ccda20e9ed760b8f978dff50f2a4e9bc253ac167fb0a05b0783ef52" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/8bf/295fe459343bc/pillow-13.0.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:8bf295fe459343bc6093c8e5e0df60bfa189e0fcb775a22e2c2488fdeccc6c0d" },
@@ -2330,11 +2076,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/c50/c80e3591e5cf9/pillow-13.0.0-cp315-cp315t-win32.whl", hash = "sha256:c50c80e3591e5cf9a8dfa6007d4f10732f02e32263850999286e56ccd650cfb2" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/adb/3c2124c68e480/pillow-13.0.0-cp315-cp315t-win_amd64.whl", hash = "sha256:adb3c2124c68e480f4632d06cb7caa3b48a51678475f483b4edb1c6dee29ea43" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/4a2/5756244bdcce3/pillow-13.0.0-cp315-cp315t-win_arm64.whl", hash = "sha256:4a25756244bdcce3b50580baadf320fa48297f0eeb8e114ba64139a40d4d0fc8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/405/be6058e206a86/pillow-13.0.0-pp311-pypy311_pp80-macosx_10_15_x86_64.whl", hash = "sha256:405be6058e206a86fedce2f715ecc2343f94072d7925251632dffa2c05f70dca" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b84/be41387fc00db/pillow-13.0.0-pp311-pypy311_pp80-macosx_11_0_arm64.whl", hash = "sha256:b84be41387fc00db28c13c02e30d42b02d8d8f6a4a741a1aee6012ca7f1f6039" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a19/2360d512305fe/pillow-13.0.0-pp311-pypy311_pp80-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a192360d512305fe92d3053e4f7627bbad1f7708f1f4ad38cccd9336acabe9ad" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/83b/37abd87b590ac/pillow-13.0.0-pp311-pypy311_pp80-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:83b37abd87b590acd8f47ca8a61f70893322b11834d36e07c2298dacad4d14d2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/73e/e25cf8cf8b75d/pillow-13.0.0-pp311-pypy311_pp80-win_amd64.whl", hash = "sha256:73ee25cf8cf8b75d5a5aeed7cb6588f5e5dbfbb0fde51707b630bbb23897645c" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/861/9685cad8efc4c/pillow-13.0.0-pp312-pypy312_pp80-macosx_10_15_x86_64.whl", hash = "sha256:8619685cad8efc4c38c66d3b36aad854523297c43d748b3b6f0cc03c90ba3463" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/7e9/1e97a929232cd/pillow-13.0.0-pp312-pypy312_pp80-macosx_11_0_arm64.whl", hash = "sha256:7e91e97a929232cdb828889ee6ad0e48d7f40f4ec38818f4e4a8968b2b1af22e" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/93f/f9c9c3663ce23/pillow-13.0.0-pp312-pypy312_pp80-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:93ff9c9c3663ce23aaa5d0b6b6abac55359e2a0c06c7e30f3771829af816be63" },
@@ -2489,17 +2230,6 @@ version = "2.9.12"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/5ac/9444edc768c02/psycopg2_binary-2.9.12.tar.gz", hash = "sha256:5ac9444edc768c02a6b6a591f070b8aae28ff3a99be57560ac996001580f294c" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5c8/ce6c61bd1b1f6/psycopg2_binary-2.9.12-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:5c8ce6c61bd1b1f6b9c24ee32211599f6166af2c55abb19456090a21fd16554b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b4a/9eaa6e7f4ff91/psycopg2_binary-2.9.12-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:b4a9eaa6e7f4ff91bec10aa3fb296878e75187bced5cc4bafe17dc40915e1326" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c65/28cefc8e50fcc/psycopg2_binary-2.9.12-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:c6528cefc8e50fcc6f4a107e27a672058b36cc5736d665476aeb413ba88dbb06" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e4e/184b1fb6072bf/psycopg2_binary-2.9.12-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:e4e184b1fb6072bf05388aa41c697e1b2d01b3473f107e7ec44f186a32cfd0b8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/476/6ab678563054d/psycopg2_binary-2.9.12-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4766ab678563054d3f1d064a4db19cc4b5f9e3a8d9018592a8285cf200c248f3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5a0/253224780c978/psycopg2_binary-2.9.12-cp311-cp311-manylinux_2_38_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:5a0253224780c978746cb9be55a946bcdaf40fe3519c0f622924cdabdafe2c39" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0dc/9228d47c46bda/psycopg2_binary-2.9.12-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:0dc9228d47c46bda253d2ecd6bb93b56a9f2d7ad33b684a1fa3622bf74ffe30c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f92/1f3cd87035ef7/psycopg2_binary-2.9.12-cp311-cp311-musllinux_1_2_ppc64le.whl", hash = "sha256:f921f3cd87035ef7df233383011d7a53ea1d346224752c1385f1edfd790ceb6a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3d9/99bd982a72311/psycopg2_binary-2.9.12-cp311-cp311-musllinux_1_2_riscv64.whl", hash = "sha256:3d999bd982a723113c1a45b55a7a6a90d64d0ed2278020ed625c490ff7bef96c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/29d/4d134bd0ab46f/psycopg2_binary-2.9.12-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:29d4d134bd0ab46ffb04e94aa3c5fa3ef582e9026609165e2f758ff76fc3a3be" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/cb4/a1dacdd480771/psycopg2_binary-2.9.12-cp311-cp311-win_amd64.whl", hash = "sha256:cb4a1dacdd48077150dc762a9e5ddbf32c256d66cb46f80839391aa458774936" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/5cd/c05117180c5fa/psycopg2_binary-2.9.12-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:5cdc05117180c5fa9c40eea8ea559ce64d73824c39d928b7da9fb5f6a9392433" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/d32/27a3bc228c10d/psycopg2_binary-2.9.12-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:d3227a3bc228c10d21011a99245edca923e4e8bf461857e869a507d9a41fe9f6" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/995/ce929eede89db/psycopg2_binary-2.9.12-cp312-cp312-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:995ce929eede89db6254b50827e2b7fd61e50d11f0b116b29fffe4a2e53c4580" },
@@ -2553,13 +2283,6 @@ version = "24.0.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/85f/e721a14dd823a/pyarrow-24.0.0.tar.gz", hash = "sha256:85fe721a14dd823aca09127acbb06c3ca723efbd436c004f16bca601b04dcc83" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b0e/131f880cda8d0/pyarrow-24.0.0-cp311-cp311-macosx_12_0_arm64.whl", hash = "sha256:b0e131f880cda8d04e076cee175a46fc0e8bc8b65c99c6c09dff6669335fde74" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1b2/fe7f9a5566401/pyarrow-24.0.0-cp311-cp311-macosx_12_0_x86_64.whl", hash = "sha256:1b2fe7f9a5566401a0ef2571f197eb92358925c1f0c8dba305d6e43ea0871bb3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0b3/537c00fb8d384/pyarrow-24.0.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:0b3537c00fb8d384f15ac1e79b6eb6db04a16514c8c1d22e59a9b95c8ba42868" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/14e/31a3c9e35f1ab/pyarrow-24.0.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:14e31a3c9e35f1ab6356c6378f6f72830e6d2d5f1791df3774a7b097d18a6a1e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b7d/9a514e73bc427/pyarrow-24.0.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:b7d9a514e73bc42711e6a35aaccf3587c520024fe0a25d830a1a8a27c15f4f57" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b19/6eb3f931862af/pyarrow-24.0.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:b196eb3f931862af3fa84c2a253514d859c08e0d8fe020e07be12e75a5a9780c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/354/05aecb474e683/pyarrow-24.0.0-cp311-cp311-win_amd64.whl", hash = "sha256:35405aecb474e683fb36af650618fd5340ee5471fc65a21b36076a18bbc6c981" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/623/3c9ed9ab9d1db/pyarrow-24.0.0-cp312-cp312-macosx_12_0_arm64.whl", hash = "sha256:6233c9ed9ab9d1db47de57d9753256d9dcffbf42db341576099f0fd9f6bf4810" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/f76/16236ec1bc2b1/pyarrow-24.0.0-cp312-cp312-macosx_12_0_x86_64.whl", hash = "sha256:f7616236ec1bc2b15bfdec22a71ab38851c86f8f05ff64f379e1278cf20c634a" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/161/7043b99bd33e5/pyarrow-24.0.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:1617043b99bd33e5318ae18eb2919af09c71322ef1ca46566cdafc6e6712fb66" },
@@ -2621,21 +2344,6 @@ dependencies = [
 ]
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/62f/875393d7f2708/pydantic_core-2.46.4.tar.gz", hash = "sha256:62f875393d7f270851f20523dd2e29f082bcc82292d66db2b64ea71f64b6e1c1" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0e9/6592440881c74/pydantic_core-2.46.4-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:0e96592440881c74a213e5ad528e2b24d3d4f940de2766bed9010ab1d9e51594" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e0d/65b8c354be7fb/pydantic_core-2.46.4-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:e0d65b8c354be7fb5f720c3caa8bc940bc2d20ce749c8e06135f07f8ed95dd7c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7bf/b192b3f4b9e8a/pydantic_core-2.46.4-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:7bfb192b3f4b9e8a89b6277b6ce787564f62cfd272055f6e685726b111dc7826" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/903/7063db01f09b0/pydantic_core-2.46.4-cp311-cp311-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:9037063db01f09b09e237c282b6792bd4da634b5402c4e7f0c61effed7701a04" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/fc0/10ab034c8c745/pydantic_core-2.46.4-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:fc010ab034c8c7452522748bf937df58020d256ccae0874463d1f4d01758af8e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/8c5/dac79fa1614d1/pydantic_core-2.46.4-cp311-cp311-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:8c5dac79fa1614d1e06ca695109c6105923bd9c7d1d6c918d4e637b7e6b32fd3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f9f/a868638bf362d/pydantic_core-2.46.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:f9fa868638bf362d3d138ea55829cefb3d5f4b0d7f142234382a15e2485dbec4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/172/99feefe090f2c/pydantic_core-2.46.4-cp311-cp311-manylinux_2_31_riscv64.whl", hash = "sha256:17299feefe090f2caa5b8e37222bb5f663e4935a8bfa6931d4102e5df1a9f398" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4c6/3ebc82684aa89/pydantic_core-2.46.4-cp311-cp311-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:4c63ebc82684aa89d9a3bcbd13d515b3be44250dc68dd3bd81526c1cb31286c3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/aaa/2a54443eff195/pydantic_core-2.46.4-cp311-cp311-musllinux_1_1_aarch64.whl", hash = "sha256:aaa2a54443eff1950ba5ddc6b6ccda0d9c84a364276a62f969bdf2a390650848" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/18e/5ceec2ab67e6d/pydantic_core-2.46.4-cp311-cp311-musllinux_1_1_armv7l.whl", hash = "sha256:18e5ceec2ab67e6d5f1a9085e5a24c9c4e2ac4545730bfe668680bca05e555f3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a0f/62d0a58f4e7da/pydantic_core-2.46.4-cp311-cp311-musllinux_1_1_x86_64.whl", hash = "sha256:a0f62d0a58f4e7da165457e995725421e0064f2255d8eccebc49f41bbc23b109" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/041/bde0a48fd37cf/pydantic_core-2.46.4-cp311-cp311-win32.whl", hash = "sha256:041bde0a48fd37cf71cab1c9d56d3e8625a3793fef1f7dd232b3ff37e978ecda" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/6f2/eeda33a839975/pydantic_core-2.46.4-cp311-cp311-win_amd64.whl", hash = "sha256:6f2eeda33a839975441c86a4119e1383c50b47faf0cbb5176985565c6bb02c33" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/14f/4c5d6db102bd7/pydantic_core-2.46.4-cp311-cp311-win_arm64.whl", hash = "sha256:14f4c5d6db102bd796a627bbb3a17b4cf4574b9ae861d8b7c9a9661c6dd3362d" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/324/5406455a5d981/pydantic_core-2.46.4-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:3245406455a5d98187ec35530fd772b1d799b26667980872c8d4614991e2c4a2" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/962/ccbab7b642487/pydantic_core-2.46.4-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:962ccbab7b642487b1d8b7df90ef677e03134cf1fd8880bf698649b22a69371f" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/823/3f2947cf85404/pydantic_core-2.46.4-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:8233f2947cf85404441fd7e0085f53b10c93e0ee78611099b5c7237e36aacbf7" },
@@ -2696,22 +2404,10 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/e84/6ae7835bf0703/pydantic_core-2.46.4-cp314-cp314t-win32.whl", hash = "sha256:e846ae7835bf0703ae43f534ab79a867146dadd59dc9ca5c8b53d5c8f7c9ef02" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/210/8ba5c1c1eca18/pydantic_core-2.46.4-cp314-cp314t-win_amd64.whl", hash = "sha256:2108ba5c1c1eca18030634489dc544844144ee36357f2f9f780b93e7ddbb44b5" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/4fc/be087dbc2068a/pydantic_core-2.46.4-cp314-cp314t-win_arm64.whl", hash = "sha256:4fcbe087dbc2068af7eda3aa87634eba216dbda64d1ae73c8684b621d33f6596" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/14d/4edf427bdcf95/pydantic_core-2.46.4-graalpy311-graalpy242_311_native-macosx_10_12_x86_64.whl", hash = "sha256:14d4edf427bdcf950a8a02d7cb44a08614388dd6e1bdcbf4f67504fa7887da9c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0ce/40cd7b21210e9/pydantic_core-2.46.4-graalpy311-graalpy242_311_native-macosx_11_0_arm64.whl", hash = "sha256:0ce40cd7b21210e99342afafbd4d0f76d784eb5b1d60f3bdc566be4983c6c73b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/908/84113d8b48f76/pydantic_core-2.46.4-graalpy311-graalpy242_311_native-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:90884113d8b48f760e9587002789ddd741e76ab9f89518cd1e43b1f1a52ec44b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/66c/e7632c22d837c/pydantic_core-2.46.4-graalpy311-graalpy242_311_native-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:66ce7632c22d837c95301830e111ad0128a32b8207533b60896a96c4915192ea" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/1d8/ba486450b14f3/pydantic_core-2.46.4-graalpy312-graalpy250_312_native-macosx_10_12_x86_64.whl", hash = "sha256:1d8ba486450b14f3b1d63bc521d410ec7565e52f887b9fb671791886436a42f7" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/300/9f12e4e90b7f8/pydantic_core-2.46.4-graalpy312-graalpy250_312_native-macosx_11_0_arm64.whl", hash = "sha256:3009f12e4e90b7f88b4f9adb1b0c4a3d58fe7820f3238c190047209d148026df" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/ad7/85e92e6dc634c/pydantic_core-2.46.4-graalpy312-graalpy250_312_native-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:ad785e92e6dc634c21555edc8bd6b64957ab844541bcb96a1366c202951ae526" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/00c/603d540afdd6b/pydantic_core-2.46.4-graalpy312-graalpy250_312_native-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:00c603d540afdd6b80eb39f078f33ebd46211f02f33e34a32d9f053bba711de0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0c5/63b08bca408dc/pydantic_core-2.46.4-pp311-pypy311_pp73-macosx_10_12_x86_64.whl", hash = "sha256:0c563b08bca408dc7f65f700633d8442fffb2421fc47b8101377e9fd65051ff0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/db0/6ffe51636ffe9/pydantic_core-2.46.4-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:db06ffe51636ffe9ca531fe9023dd64bdd794be8754cb5df57c5498ae5b518a7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/133/878133d271ade/pydantic_core-2.46.4-pp311-pypy311_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:133878133d271ade3d41d1bfb2a45ec38dbdbda40bc065921c6b04e4630127e2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9bc/519fbf2b75783/pydantic_core-2.46.4-pp311-pypy311_pp73-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:9bc519fbf2b7578398853d815009ae5e4d4603d12f4e3f91da8c06852d3da3e9" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c7a/7bd4e39e8e4c1/pydantic_core-2.46.4-pp311-pypy311_pp73-musllinux_1_1_aarch64.whl", hash = "sha256:c7a7bd4e39e8e4c12c39cd480356842b6a8a06e41b23a55a5e3e191718838ddf" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d39/6ec2b979760aa/pydantic_core-2.46.4-pp311-pypy311_pp73-musllinux_1_1_armv7l.whl", hash = "sha256:d396ec2b979760aaf3218e76c24e65bd0aca24983298653b3a9d7a45f9e47b30" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/86e/1a4418c6cd97d/pydantic_core-2.46.4-pp311-pypy311_pp73-musllinux_1_1_x86_64.whl", hash = "sha256:86e1a4418c6cd97d60c95c71164158eaf7324fae7b0923264016baa993eba6fc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d51/026d73fcfd936/pydantic_core-2.46.4-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:d51026d73fcfd93610abc7b27789c26b313920fcfb20e27462d74a7f8b06e983" },
 ]
 
 [[package]]
@@ -2848,15 +2544,6 @@ version = "6.0.3"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/d76/623373421df22/pyyaml-6.0.3.tar.gz", hash = "sha256:d76623373421df22fb4cf8817020cbb7ef15c725b9d5e45f17e189bfc384190f" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/44e/dc64787392855/pyyaml-6.0.3-cp311-cp311-macosx_10_13_x86_64.whl", hash = "sha256:44edc647873928551a01e7a563d7452ccdebee747728c1080d881d68af7b997e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/652/cb6edd41e7185/pyyaml-6.0.3-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:652cb6edd41e718550aad172851962662ff2681490a8a711af6a4d288dd96824" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/108/92704fc220243/pyyaml-6.0.3-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:10892704fc220243f5305762e276552a0395f7beb4dbf9b14ec8fd43b57f126c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/850/774a7879607d3/pyyaml-6.0.3-cp311-cp311-manylinux2014_s390x.manylinux_2_17_s390x.manylinux_2_28_s390x.whl", hash = "sha256:850774a7879607d3a6f50d36d04f00ee69e7fc816450e5f7e58d7f17f1ae5c00" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b8b/b0864c5a28024/pyyaml-6.0.3-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:b8bb0864c5a28024fac8a632c443c87c5aa6f215c0b126c449ae1a150412f31d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1d3/7d57ad971609c/pyyaml-6.0.3-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:1d37d57ad971609cf3c53ba6a7e365e40660e3be0e5175fa9f2365a379d6095a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/375/03bfbfc9d2c40/pyyaml-6.0.3-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:37503bfbfc9d2c40b344d06b2199cf0e96e97957ab1c1b546fd4f87e53e5d3e4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/809/8f252adfa6c80/pyyaml-6.0.3-cp311-cp311-win32.whl", hash = "sha256:8098f252adfa6c80ab48096053f512f2321f0b998f98150cea9bd23d83e1467b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9f3/bfb4965eb8744/pyyaml-6.0.3-cp311-cp311-win_amd64.whl", hash = "sha256:9f3bfb4965eb874431221a3ff3fdcddc7e74e3b07799e0e84ca4a0f867d449bf" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/7f0/47e29dcae4460/pyyaml-6.0.3-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:7f047e29dcae44602496db43be01ad42fc6f1cc0d8cd6c83d342306c32270196" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/fc0/9d0aa354569bc/pyyaml-6.0.3-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:fc09d0aa354569bc501d4e787133afc08552722d3ab34836a80547331bb5d4a0" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/914/9cad251584d5f/pyyaml-6.0.3-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:9149cad251584d5fb4981be1ecde53a1ca46c891a79788c0df828d2f166bda28" },
@@ -2938,22 +2625,6 @@ version = "2026.5.9"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/a82/34aa23ec39894/regex-2026.5.9.tar.gz", hash = "sha256:a8234aa23ec39894bfe4a3f1b85616a7032481964a13ac6fc9f10de4f6fca270" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ccf/5249114cc3e77/regex-2026.5.9-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:ccf5249114cc3e772ecdd88a98a86eca0fd74c61ce32a94743758c083fc05d48" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/46f/1326ca6e65b08/regex-2026.5.9-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:46f1326ca6e65b0879d23ca302c0f2415aad42ff0309b9c818e7949fe19a41d8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ef3/1cbfe458e21c6/regex-2026.5.9-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:ef31cbfe458e21c6122ba8150ff060e0c7789ed0d26eb423f25472584920b555" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/992/604d02e6d9c6d/regex-2026.5.9-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:992604d02e6d9c6d786c24a706a71ecffe1020fc1ef264044474cd81fa2c3919" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c94/11dd64ca95477/regex-2026.5.9-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:c9411dd64ca95477225734a93dfc8583b51916b8d5942f99d6cac21e09965451" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3dd/4a3ff360dfb83/regex-2026.5.9-cp311-cp311-manylinux2014_s390x.manylinux_2_17_s390x.manylinux_2_28_s390x.whl", hash = "sha256:3dd4a3ff360dfb836fecdb93a4598f9d6e2ac81e3e397125145c6221bf58cf4c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2a6/61a7d270a61f7/regex-2026.5.9-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:2a661a7d270a61f7cf460caee8b9fa2d5ef9e5c681234bcb9e0fe14f488e7dfc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f07/9e50a0d3cc3cd/regex-2026.5.9-cp311-cp311-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:f079e50a0d3cc3cd5091fa9ff45869a2e6b2cd35895731edafb0327901a8d86d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4eb/e8f0b5ec5a502/regex-2026.5.9-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:4ebe8f0b5ec5a5024dc4a4c59f444c4e9afc5f2abdbb8962065b75d27fb971f9" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/97c/f3bc1b7d7d230/regex-2026.5.9-cp311-cp311-musllinux_1_2_ppc64le.whl", hash = "sha256:97cf3bc1b7d7d2306772ec07366c80d9df00ff79e79cea32898883a646d2fae2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0f9/eede6a5cbdc02/regex-2026.5.9-cp311-cp311-musllinux_1_2_riscv64.whl", hash = "sha256:0f9eede6a5cbdc02d4978090186390936e1776a7d1359b21e41014c609880bcf" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/01f/0f5f55f4b64da/regex-2026.5.9-cp311-cp311-musllinux_1_2_s390x.whl", hash = "sha256:01f0f5f55f4b64dacec85dc116d3c05fd23ad3ff037bbc73a2085775953c2611" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/126/8eddd8486dc56/regex-2026.5.9-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:1268eddd8486dc561d08eee1156e40aa3a8fe10f4bdec8fa653b455fcbffd12c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/867/6474c07469d6f/regex-2026.5.9-cp311-cp311-win32.whl", hash = "sha256:8676474c07469d6f33dd1085ca2cd45f65785f32518f2b20e36d9953ca07f994" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/246/de9d60aa3f853/regex-2026.5.9-cp311-cp311-win_amd64.whl", hash = "sha256:246de9d60aa3f8538b519834dd95cbf276ea263d6a7bd5a3666dc3fa0230505b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d72/6ca3f0d76969b/regex-2026.5.9-cp311-cp311-win_arm64.whl", hash = "sha256:d726ca3f0d76969bf1e8e477d160d3d666bbf999f6860bd314889e5345782046" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/57e/eeb05db797941/regex-2026.5.9-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:57eeeb05db7979413dec5438f2db21d7ecbba787cde7a711df1a6f6df672aa06" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/398/c521292f4c7fb/regex-2026.5.9-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:398c521292f4c7fb807001dcd54694d3a1fcafc179a36ad9cc56f98df85930b6" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/f7a/7c26137296beb/regex-2026.5.9-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:f7a7c26137296beba7784de6eba69c6a93a63ccebc385e4962fe67e267a91225" },
@@ -3094,21 +2765,6 @@ version = "2026.5.1"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/07b/24fea40541e28/rpds_py-2026.5.1.tar.gz", hash = "sha256:07b24fea40541e28570e5b795a4a38fbdcd12550c06bd0748005ecc8116ca256" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/339/7a5ed7174dc27/rpds_py-2026.5.1-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:3397a5ed7174dc2786bb214030232fc36fe8e5584fec43a9952cc542b1a12036" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/99a/b6ba7bfa2cb0f/rpds_py-2026.5.1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:99ab6ba7bfa2cb0f96a04e3652355bf04e3f51aceb1e943b8541dab7ba4828cc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d0e/fbe45632665e5/rpds_py-2026.5.1-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:d0efbe45632665e53e3db8fe1e5692db58fc5cb9bab4459d570b83efefe11164" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/01d/17b29c0c23d82/rpds_py-2026.5.1-cp311-cp311-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:01d17b29c0c23d82b1f4751147ec49cf451f1fc2554eb9ef5f957e55d2656ead" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/755/9f72b94ae5265/rpds_py-2026.5.1-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:7559f72b94ae52659086c595dfa017cde03155f7832071d30959049052cb3ece" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9e2/5b7088f9ccbfc/rpds_py-2026.5.1-cp311-cp311-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:9e25b7088f9ccbfc0dfcaa52bf969300ca229e10ecf758974ebcbb080a4b37bb" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/613/fc4ee9eaef26d/rpds_py-2026.5.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:613fc4ee9eaef26dc5840666214dd6fbcebcf32f46e76f4abc473059f4e13dda" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/852/64a90ff4c05c1/rpds_py-2026.5.1-cp311-cp311-manylinux_2_31_riscv64.whl", hash = "sha256:85264a90ff4c05c1568dd65f5921c837614b67c60358fb4c17df3b7f2e90690a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/fe7/1bca7d547acb1/rpds_py-2026.5.1-cp311-cp311-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:fe71bca7d547acb17027c7fd1624ff8aae623499c498d3e7011182c4de5c25e0" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a05/fa4f41f37ec97/rpds_py-2026.5.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:a05fa4f41f37ec97c9c260441a940450a192f78d774d2b097eee1379f1e1246a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/df1/d2a1996755b24/rpds_py-2026.5.1-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:df1d2a1996755b24b9ecee92cb4d36c28f86f464a6a173349c26bab41e94b8c2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/889/5840ac4809e5f/rpds_py-2026.5.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:8895840ac4809e5f60c88fd07617cd71326e73d6e5a8aa783c5c0f7c24985de2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/368/4a59b158a7683/rpds_py-2026.5.1-cp311-cp311-win32.whl", hash = "sha256:3684a59b158a7683aaeb8e25352e9a9dd2122cec78f2d8530266e4f91b4c7b3f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7bd/530e6a530bb3e/rpds_py-2026.5.1-cp311-cp311-win_amd64.whl", hash = "sha256:7bd530e6a530bb3ea892f194fafa455f3516ac25ecf7143fd33c09be62b0470a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0a5/ae4dbe43c1076/rpds_py-2026.5.1-cp311-cp311-win_arm64.whl", hash = "sha256:0a5ae4dbe43c1076983b72616496919872ae7bbe7a1e21cc48336bc3154d130b" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/3ab/e24a66e57adcf/rpds_py-2026.5.1-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:3abe24a66e57adcfa645d718063a5fa5103ecc71ddbf26d78af8f9368018ff1d" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/58b/1d94308ddf0b1/rpds_py-2026.5.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:58b1d94308ddf0b1982f61f2eb54bf92997c9ece8a8093ef014250f4a517906c" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/0fa/92420128dadce/rpds_py-2026.5.1-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:0fa92420128dadce7f54bd73ba1825a273e9268fe9e35dbf7e6362890efa4e08" },
@@ -3211,18 +2867,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b1b/e5c35683684d5/rpds_py-2026.5.1-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:b1be5c35683684d5331b93600c210e8367c254683d8a6df6bd21bd2da3a334fb" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/758/08f6c38ce7749/rpds_py-2026.5.1-cp315-cp315t-win32.whl", hash = "sha256:75808f6c38ce7749bb68cc2770161aae5045e6c6f6781a9782e74b93304399df" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/90b/d6630002a1c7f/rpds_py-2026.5.1-cp315-cp315t-win_amd64.whl", hash = "sha256:90bd6630002a1c7f09e7843dd79f0d24f3d2897cc25a753480917865d14f15b3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/edf/2765d84e42447/rpds_py-2026.5.1-pp311-pypy311_pp73-macosx_10_12_x86_64.whl", hash = "sha256:edf2765d84e42447f112ad877af8fe1db0089aaec5b28e88d6eab45e7fe99cea" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ad3/773236e95f7f3/rpds_py-2026.5.1-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:ad3773236e95f7f33991eb125224b7da66f206504d032a253a02da7e134519fb" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a04/df86b3f0fade3/rpds_py-2026.5.1-pp311-pypy311_pp73-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:a04df86b3f0fade39ec8fd0e0aab089b1da9fbd2b48df778a57ef96f5e7d38df" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/614/2dbd80c4df62a/rpds_py-2026.5.1-pp311-pypy311_pp73-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:6142dbd80c4df62a5d899f0d616d417f84e0bc8d32526c8e5589019d75d028a7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0b3/5217adefe87f2/rpds_py-2026.5.1-pp311-pypy311_pp73-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:0b35217adefe87f2fe4db7e9766cabe84744bfe9616d9667be18988928c7f2dc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b95/d5e11fc712b75/rpds_py-2026.5.1-pp311-pypy311_pp73-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:b95d5e11fc712b752081183a55a244c03cd00570489edd7014d8899f8ceb8162" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/141/c9498daf2ace9/rpds_py-2026.5.1-pp311-pypy311_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:141c9498daf2ace9eda35d2b0e376f9ea8b058d84f2aef4f96fccfd449a2f251" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/6f2/49f8b860a200a/rpds_py-2026.5.1-pp311-pypy311_pp73-manylinux_2_31_riscv64.whl", hash = "sha256:6f249f8b860a200ad35193af961183ebe9132710484e6f6ce0cf89fd83c63a9a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e4a/bbf391a70be86/rpds_py-2026.5.1-pp311-pypy311_pp73-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:e4abbf391a70be864920858bf360f4fb380577c9a0f732438a1996726e2c195b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c74/005a7bb87752a/rpds_py-2026.5.1-pp311-pypy311_pp73-musllinux_1_2_aarch64.whl", hash = "sha256:c74005a7bb87752acf351c93897ec63ad77a07a0da7ecad9c050e32e7286ba34" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/821/3afbe8a3a906f/rpds_py-2026.5.1-pp311-pypy311_pp73-musllinux_1_2_i686.whl", hash = "sha256:8213afbe8a3a906fb9acb2014423fe3359ee783d0bf90995f70623a3217bfa6c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/8c4/3a8a973270fd1/rpds_py-2026.5.1-pp311-pypy311_pp73-musllinux_1_2_x86_64.whl", hash = "sha256:8c43a8a973270fd173bf48cdf80bbe66312421cba68d40845034f174f2389049" },
 ]
 
 [[package]]
@@ -3284,12 +2928,6 @@ dependencies = [
 ]
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/9bc/cbb3b40e3de10/scikit_learn-1.8.0.tar.gz", hash = "sha256:9bccbb3b40e3de10351f8f5068e105d0f4083b1a65fa07b6634fbc401a6287fd" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/146/b4d36f800c013/scikit_learn-1.8.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:146b4d36f800c013d267b29168813f7a03a43ecd2895d04861f1240b564421da" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f98/4ca4b14914e6b/scikit_learn-1.8.0-cp311-cp311-macosx_12_0_arm64.whl", hash = "sha256:f984ca4b14914e6b4094c5d52a32ea16b49832c03bd17a110f004db3c223e8e1" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5e3/0adb87f0cc81c/scikit_learn-1.8.0-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:5e30adb87f0cc81c7690a84f7932dd66be5bac57cfe16b91cb9151683a4a2d3b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ada/8121bcb4dac28/scikit_learn-1.8.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ada8121bcb4dac28d930febc791a69f7cb1673c8495e5eee274190b73a4559c1" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c57/b1b610bd1f40b/scikit_learn-1.8.0-cp311-cp311-win_amd64.whl", hash = "sha256:c57b1b610bd1f40ba43970e11ce62821c2e6569e4d74023db19c6b26f246cb3b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/283/8551e011a64e3/scikit_learn-1.8.0-cp311-cp311-win_arm64.whl", hash = "sha256:2838551e011a64e3053ad7618dda9310175f7515f1742fa2d756f7c874c05961" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/5fb/63362b5a7ddab/scikit_learn-1.8.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:5fb63362b5a7ddab88e52b6dbb47dac3fd7dafeee740dc6c8d8a446ddedade8e" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/502/5ce924beccb28/scikit_learn-1.8.0-cp312-cp312-macosx_12_0_arm64.whl", hash = "sha256:5025ce924beccb28298246e589c691fe1b8c1c96507e6d27d12c5fadd85bfd76" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/449/6bb2cf7a43ce1/scikit_learn-1.8.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4496bb2cf7a43ce1a2d7524a79e40bc5da45cf598dbf9545b7e8316ccba47bb4" },
@@ -3331,16 +2969,6 @@ dependencies = [
 ]
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/95d/8e012d8cb8816/scipy-1.17.1.tar.gz", hash = "sha256:95d8e012d8cb8816c226aef832200b1d45109ed4464303e997c5b13122b297c0" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1f9/5b894f1372933/scipy-1.17.1-cp311-cp311-macosx_10_14_x86_64.whl", hash = "sha256:1f95b894f13729334fb990162e911c9e5dc1ab390c58aa6cbecb389c5b5e28ec" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e18/f12c6b0bc5a59/scipy-1.17.1-cp311-cp311-macosx_12_0_arm64.whl", hash = "sha256:e18f12c6b0bc5a592ed23d3f7b891f68fd7f8241d69b7883769eb5d5dfb52696" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a34/72cfbca0a5417/scipy-1.17.1-cp311-cp311-macosx_14_0_arm64.whl", hash = "sha256:a3472cfbca0a54177d0faa68f697d8ba4c80bbdc19908c3465556d9f7efce9ee" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/766/e0dc5a616d026/scipy-1.17.1-cp311-cp311-macosx_14_0_x86_64.whl", hash = "sha256:766e0dc5a616d026a3a1cffa379af959671729083882f50307e18175797b3dfd" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/744/b2bf3640d907b/scipy-1.17.1-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:744b2bf3640d907b79f3fd7874efe432d1cf171ee721243e350f55234b4cec4c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/43a/f8d1f3bea6425/scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:43af8d1f3bea642559019edfe64e9b11192a8978efbd1539d7bc2aaa23d92de4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/cd9/6a1898c0a47be/scipy-1.17.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:cd96a1898c0a47be4520327e01f874acfd61fb48a9420f8aa9f6483412ffa444" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4eb/6c25dd62ee8d5/scipy-1.17.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:4eb6c25dd62ee8d5edf68a8e1c171dd71c292fdae95d8aeb3dd7d7de4c364082" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d30/e57c72013c2a4/scipy-1.17.1-cp311-cp311-win_amd64.whl", hash = "sha256:d30e57c72013c2a4fe441c2fcb8e77b14e152ad48b5464858e07e2ad9fbfceff" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9ec/b4efb1cd6e8c4/scipy-1.17.1-cp311-cp311-win_arm64.whl", hash = "sha256:9ecb4efb1cd6e8c4afea0daa91a87fbddbce1b99d2895d151596716c0b2e859d" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/35c/3a56d2ef83efc/scipy-1.17.1-cp312-cp312-macosx_10_14_x86_64.whl", hash = "sha256:35c3a56d2ef83efc372eaec584314bd0ef2e2f0d2adb21c55e6ad5b344c0dcb8" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/fcb/310ddb270a061/scipy-1.17.1-cp312-cp312-macosx_12_0_arm64.whl", hash = "sha256:fcb310ddb270a06114bb64bbe53c94926b943f5b7f0842194d585c65eb4edd76" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/cc9/0d2e9c7e5c7f1/scipy-1.17.1-cp312-cp312-macosx_14_0_arm64.whl", hash = "sha256:cc90d2e9c7e5c7f1a482c9875007c095c3194b1cfedca3c2f3291cdc2bc7c086" },
@@ -3437,17 +3065,6 @@ version = "4.1.1"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/c08/eb9f7a90f77ae/simplejson-4.1.1.tar.gz", hash = "sha256:c08eb9f7a90f77ae470e19a07472e9a79ebc0d1c2315d86a72767665bd5ba79f" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/286/7c64d92abd199/simplejson-4.1.1-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:2867c64d92abd1992c15666fae198203093f593e43d6b81adf176bae530d493a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4c4/7c46e16c8ea9e/simplejson-4.1.1-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:4c47c46e16c8ea9e4850061e6ed5aa2b9cd2074cb2274bfd9c138cba15ce7453" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e29/4e33dbf316a9b/simplejson-4.1.1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:e294e33dbf316a9bbdd4030d46503c9b0f19470ae7ad6af5bae6c426bc2e869f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7ce/252b28fddbdd8/simplejson-4.1.1-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:7ce252b28fddbdd83db5bd7d93dad2a8a591d7ada098afec9c1b23d6b722a7a4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4c4/4ef6b02a4eb67/simplejson-4.1.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:4c44ef6b02a4eb67ed17a72342341792149b3ff46f15426c26e970e49addf327" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/82b/fca2b85a34178/simplejson-4.1.1-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:82bfca2b85a34178c25829c703f0a9e9f113a5af7539285bd3efb583a0bf1ba3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0e4/b23f71dd781f8/simplejson-4.1.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:0e4b23f71dd781f8830f1663dc01a4944d3dbf87a1f93d78fba1cf64722d0ccf" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/82f/ee635d7b73ad8/simplejson-4.1.1-cp311-cp311-musllinux_1_2_ppc64le.whl", hash = "sha256:82fee635d7b73ad801030b05a75fbd34a098da0c2ecf600667a03636d09e1e42" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/68e/62eda21192c5e/simplejson-4.1.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:68e62eda21192c5ea9bb92d571ca46a4477fef48762f50d433de2b4253051551" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ffd/3d82294b47f5e/simplejson-4.1.1-cp311-cp311-win32.whl", hash = "sha256:ffd3d82294b47f5ec64050021ace95fd62628a0c1cc8bbf4d06d2d1fb697e055" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/78a/3fe0995be42be/simplejson-4.1.1-cp311-cp311-win_amd64.whl", hash = "sha256:78a3fe0995be42bed62a26aa78e0e0b4d87c6545785346b9cc898f3389569a35" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/190/40a17154dc03d/simplejson-4.1.1-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:19040a17154dc03d289bab68d73ce0a6a0be01de30c584bbdd93490bead14b22" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/a94/ebaecdbaa80d9/simplejson-4.1.1-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:a94ebaecdbaa80d9551a3ec6bf0c9302fc8b53ab6c1b2bfd498a1df4cb28158d" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/673/41c95c0a168ab/simplejson-4.1.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:67341c95c0a168ab4a6d1e807e50463f1c8da932c3286d81e201266c427061fa" },
@@ -3524,58 +3141,14 @@ wheels = [
 
 [[package]]
 name = "sqlalchemy"
-version = "1.4.54"
-source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
-resolution-markers = [
-    "python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-]
-dependencies = [
-    { name = "greenlet", marker = "platform_machine == 'AMD64' or platform_machine == 'WIN32' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'ppc64le' or platform_machine == 'win32' or platform_machine == 'x86_64'" },
-]
-sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/447/0fbed088c35dc/sqlalchemy-1.4.54.tar.gz", hash = "sha256:4470fbed088c35dc20b78a39aaf4ae54fe81790c783b3264872a0224f437c31a" }
-wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b05/e0626ec1c3914/SQLAlchemy-1.4.54-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:b05e0626ec1c391432eabb47a8abd3bf199fb74bfde7cc44a26d2b1b352c2c6e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/13e/91d6892b5fcb9/SQLAlchemy-1.4.54-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:13e91d6892b5fcb94a36ba061fb7a1f03d0185ed9d8a77c84ba389e5bb05e936" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/fb5/9a11689ff3c58/SQLAlchemy-1.4.54-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:fb59a11689ff3c58e7652260127f9e34f7f45478a2f3ef831ab6db7bcd72108f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/139/0ca2d301a2708/SQLAlchemy-1.4.54-cp311-cp311-win32.whl", hash = "sha256:1390ca2d301a2708fd4425c6d75528d22f26b8f5cbc9faba1ddca136671432bc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2b3/7931eac4b837c/SQLAlchemy-1.4.54-cp311-cp311-win_amd64.whl", hash = "sha256:2b37931eac4b837c45e2522066bda221ac6d80e78922fb77c75eb12e4dbcdee5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3f0/1c2629a7d6b30/SQLAlchemy-1.4.54-cp312-cp312-macosx_10_9_universal2.whl", hash = "sha256:3f01c2629a7d6b30d8afe0326b8c649b74825a0e1ebdcb01e8ffd1c920deb07d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9c2/4dd161c06992e/SQLAlchemy-1.4.54-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:9c24dd161c06992ed16c5e528a75878edbaeced5660c3db88c820f1f0d3fe1f4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b5e/0d47d619c739b/SQLAlchemy-1.4.54-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:b5e0d47d619c739bdc636bbe007da4519fc953393304a5943e0b5aec96c9877c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/12b/c0141b245918b/SQLAlchemy-1.4.54-cp312-cp312-win32.whl", hash = "sha256:12bc0141b245918b80d9d17eca94663dbd3f5266ac77a0be60750f36102bbb0f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f94/1aaf15f47f316/SQLAlchemy-1.4.54-cp312-cp312-win_amd64.whl", hash = "sha256:f941aaf15f47f316123e1933f9ea91a6efda73a161a6ab6046d1cde37be62c88" },
-]
-
-[[package]]
-name = "sqlalchemy"
 version = "2.0.50"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
-resolution-markers = [
-    "python_full_version >= '3.14' and sys_platform == 'win32'",
-    "python_full_version >= '3.14' and sys_platform == 'emscripten'",
-    "python_full_version >= '3.14' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'win32'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
-]
 dependencies = [
     { name = "greenlet", marker = "platform_machine == 'AMD64' or platform_machine == 'WIN32' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'ppc64le' or platform_machine == 'win32' or platform_machine == 'x86_64'" },
     { name = "typing-extensions" },
 ]
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/af5/607d11ef90fd6/sqlalchemy-2.0.50.tar.gz", hash = "sha256:af5607d11ef90fd6a5c0549fe0045dce1663d427426bcfb506dcb5346a85a3b9" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1aa/6e403663a9c43/sqlalchemy-2.0.50-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:1aa6e403663a9c43c8fef7ce4bdb4cf48bcd8d352e91deda2a99f963270bd508" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/51b/637a84f9fa35a/sqlalchemy-2.0.50-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:51b637a84f9fa35ae1f9017e786cb142974a25305085e1b378b3647a67f65ad3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2da/b927761d91085/sqlalchemy-2.0.50-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:2dab927761d9108550f0cf8e66ff21af56f907a0ce0a689793db615e2b55f62c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/545/eae198d37bcf8/sqlalchemy-2.0.50-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:545eae198d37bcf837a10ede3684e2af32458d6f35c597c35c2de7502dc38fc4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0fe/c460e18cdbb4c/sqlalchemy-2.0.50-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:0fec460e18cdbb4c7773531122ce9a27e96c6ca17af3933941d94da475ad2c86" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e6e/814658818fd16/sqlalchemy-2.0.50-cp311-cp311-win32.whl", hash = "sha256:e6e814658818fd165e749e3d8490ef16cc7f379a118c37ada8b0589ffbaaac22" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1c5/f858fe79c9f5d/sqlalchemy-2.0.50-cp311-cp311-win_amd64.whl", hash = "sha256:1c5f858fe79c9f5d8fda065c06186356acb7f8df3cd52dbd5ee3f200e4b144f5" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/23a/e23d8b9d344d3/sqlalchemy-2.0.50-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:23ae23d8b9d344d30d0a92f06d45825024a5790f1c1dd4cf452636a50d3e58cb" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/47b/71b933e7b4eba/sqlalchemy-2.0.50-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:47b71b933e7b4ebad407c8fdfd70d2c4f08b78b3238bb30eebdd6eb32ca51b89" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/110/fdac56ace2789/sqlalchemy-2.0.50-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:110fdac56ace278949f00de805edacbd6141e382d992f9ba28238b3a0827a600" },
@@ -3717,15 +3290,6 @@ version = "2.4.1"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/7c7/e1a961a0b2f24/tomli-2.4.1.tar.gz", hash = "sha256:7c7e1a961a0b2f2472c1ac5b69affa0ae1132c39adcb67aba98568702b9cc23f" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f8f/0fc26ec2cc2b9/tomli-2.4.1-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:f8f0fc26ec2cc2b965b7a3b87cd19c5c6b8c5e5f436b984e85f486d652285c30" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4ab/97e64ccda8756/tomli-2.4.1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:4ab97e64ccda8756376892c53a72bd1f964e519c77236368527f758fbc36a53a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/964/81a5786729fd4/tomli-2.4.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:96481a5786729fd470164b47cdb3e0e58062a496f455ee41b4403be77cb5a076" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5a8/81ab208c0baf6/tomli-2.4.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:5a881ab208c0baf688221f8cecc5401bd291d67e38a1ac884d6736cbcd8247e9" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/471/49d5bd38761ac/tomli-2.4.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:47149d5bd38761ac8be13a84864bf0b7b70bc051806bc3669ab1cbc56216b23c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ec9/bfaf3ad2df51a/tomli-2.4.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:ec9bfaf3ad2df51ace80688143a6a4ebc09a248f6ff781a9945e51937008fcbc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ff2/983983d34813c/tomli-2.4.1-cp311-cp311-win32.whl", hash = "sha256:ff2983983d34813c1aeb0fa89091e76c3a22889ee83ab27c5eeb45100560c049" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5ee/18d9ebdb417e3/tomli-2.4.1-cp311-cp311-win_amd64.whl", hash = "sha256:5ee18d9ebdb417e384b58fe414e8d6af9f4e7a0ae761519fb50f721de398dd4e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c25/41745709bad02/tomli-2.4.1-cp311-cp311-win_arm64.whl", hash = "sha256:c2541745709bad0264b7d4705ad453b76ccd191e64aa6f0fc66b69a293a45ece" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/c74/2f741d58a2894/tomli-2.4.1-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:c742f741d58a28940ce01d58f0ab2ea3ced8b12402f162f4d534dfe18ba1cd6a" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/7f8/6fd587c4ed9dd/tomli-2.4.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:7f86fd587c4ed9dd76f318225e7d9b29cfc5a9d43de44e5754db8d1128487085" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/ff1/8e6a727ee0ab0/tomli-2.4.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:ff18e6a727ee0ab0388507b89d1bc6a22b138d1e2fa56d1ad494586d61d2eae9" },
@@ -3796,10 +3360,6 @@ dependencies = [
     { name = "typing-extensions" },
 ]
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/108/02fd383bbfed6/torch-2.12.0-cp311-cp311-macosx_14_0_arm64.whl", hash = "sha256:10802fd383bbfed646212e765a72c37d2185205d4f26eb197a254e8ac7ddcb25" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c12/592630aef72fe/torch-2.12.0-cp311-cp311-manylinux_2_28_aarch64.whl", hash = "sha256:c12592630aef72feaf18bd3f197ef587bbfa21131b31c38b23ab2e55fce92e36" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/415/c1b8d0412f675/torch-2.12.0-cp311-cp311-manylinux_2_28_x86_64.whl", hash = "sha256:415c1b8d0412f67551c8e89a2daca0fb3e56694af0281ba155eaa9da481f58b4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/dd3/7188ea325042c/torch-2.12.0-cp311-cp311-win_amd64.whl", hash = "sha256:dd37188ea325042cb1f6cafa56822b11ada2520c04791a52629b0af25bdfbfd9" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b41/339df93d49143/torch-2.12.0-cp312-cp312-macosx_14_0_arm64.whl", hash = "sha256:b41339df93d491435e790ff8bcbae1c0ce777175889bfd1281d119862793e6a2" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/8fb/ef9f108a863e7/torch-2.12.0-cp312-cp312-manylinux_2_28_aarch64.whl", hash = "sha256:8fbef9f108a863e7722a73740998967e3b074742a834fc5be3a535a2befa7057" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/4b4/f64c2c2b11f75/torch-2.12.0-cp312-cp312-manylinux_2_28_x86_64.whl", hash = "sha256:4b4f64c2c2b11f7510d93dd6412b87025ff6eddd6bb61c3b5a3d892ea20c4756" },
@@ -3876,8 +3436,6 @@ name = "triton"
 version = "3.7.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a9e/71fc392675fac/triton-3.7.0-cp311-cp311-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a9e71fc392675fac364e0ecf4ef3f76f85b7f5433a16f4c3c5fe5f05a52c85fe" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/22b/acffce443f545/triton-3.7.0-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:22bacffce443f54593dd20f05294d5a40622e0ea9ab632816f87154504356221" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/a4b/f49b00a7a377a/triton-3.7.0-cp312-cp312-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a4bf49b00a7a377a68a6da603a876e797614e6455a80e9021669c476a953ad9a" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/8f1/11161d49bf903/triton-3.7.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8f111161d49bf903c0eaedde3962353a3d841c08a836839b7cc1025b8426efcf" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/abd/f6beaa89b1bcf/triton-3.7.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:abdf6beaa89b1bcfb9a43cd990536ce66091a997841a4814b260b7bee4c88c3c" },
@@ -3977,20 +3535,6 @@ version = "0.16.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/d69/02d4375dfba4c/uuid_utils-0.16.0.tar.gz", hash = "sha256:d6902d4375dfba4c9902c736bb82d3c040417b67f7d0fa48910ddfdb1ac95de7" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/04a/f9966ecd82b78/uuid_utils-0.16.0-cp311-cp311-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:04af9966ecd82b78eeba5725e29aa1e86fb8eb84b5443dd6a9935f9fadb6678e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3d8/6ca394e0ea21b/uuid_utils-0.16.0-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:3d86ca394e0ea21bdb53784eb99276d263b93d1586f56678cab1414b7ae1d0f3" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c9f/504efeb20ffd9/uuid_utils-0.16.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:c9f504efeb20ffd9571621658f7c8093c646d33150406d5742e49ff7cd861615" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/57d/85f48535dc541/uuid_utils-0.16.0-cp311-cp311-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:57d85f48535dc541060f6b82f277cbcd12b78c04008ccc1039546cfcec027327" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/394/53f1ebf4398fb/uuid_utils-0.16.0-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:39453f1ebf4398fbeb71607f3437e2ac469c9e38b5921755c1e17ad0158a8907" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/503/61aca5c2a7707/uuid_utils-0.16.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:50361aca5c2a770728a6343df85109fe57f89ac026827f34fe0153563cdc9ce7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/948/485c47d8569a8/uuid_utils-0.16.0-cp311-cp311-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:948485c47d8569a8bf6e86f522a2599fa9134674bee9f483898e601e68c3caca" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/cee/f237cf8467fdd/uuid_utils-0.16.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:ceef237cf8467fddbf6d8466cc1f6e2c04605ec919046ef5eba10a895b559fcf" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/24e/6fa0d0ade7a9a/uuid_utils-0.16.0-cp311-cp311-musllinux_1_2_armv7l.whl", hash = "sha256:24e6fa0d0ade7a9ad60a3c296022474983243df5b4e863babb4828a85ef2e52c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1c2/df42314b014c9/uuid_utils-0.16.0-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:1c2df42314b014c9d23330f92887e21d2fc72fde0beb170c7833cd2d22d845a1" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/2e2/f369dd734050f/uuid_utils-0.16.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:2e2f369dd734050fe96ae4905c58779b09276d47d5e9a0e5cd33ec7982784341" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/733/da81d51ea5788/uuid_utils-0.16.0-cp311-cp311-win32.whl", hash = "sha256:733da81d51ea578862d8b9b754e8968b6da2be2b7840aee868917c23cae84015" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/10d/21fddb086e692/uuid_utils-0.16.0-cp311-cp311-win_amd64.whl", hash = "sha256:10d21fddb086e69245c4f0f77c7b442471f3a242aa85f62954bff157baa1c5f2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/98e/2404713677070/uuid_utils-0.16.0-cp311-cp311-win_arm64.whl", hash = "sha256:98e2404713677070cee9a99a1f1e24afd496c18e833ee1b31a0587659452ff80" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/727/fae3f0682191e/uuid_utils-0.16.0-cp312-cp312-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:727fae3f0682191ec9c8ce1cd0f71e81b471a2e26b7c5fd66712fc0f11640aa0" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/66a/9c8cedf7695c2/uuid_utils-0.16.0-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:66a9c8cedf7695c28e700f6a66bde0809c3b2e0d8a70968be7bfd47c908952e5" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/915/2bff801ec2ccf/uuid_utils-0.16.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:9152bff801ec2ccf630df06d67389090a2c612dea87fbf9a887ab4b222929f6f" },
@@ -4061,14 +3605,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/756/575d082ea4cb7/uuid_utils-0.16.0-cp314-cp314t-win32.whl", hash = "sha256:756575d082ea4cb7d2f923d5b640c0efe7c82573aab49220c4e09b62d13737ff" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/aa5/0261a83991dbb/uuid_utils-0.16.0-cp314-cp314t-win_amd64.whl", hash = "sha256:aa50261a83991dbb570a00573741455bd8f3249444f7329e5bdcd494799d1504" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/22a/17e93a371d850/uuid_utils-0.16.0-cp314-cp314t-win_arm64.whl", hash = "sha256:22a17e93a371d850ffce8fcdbacc2239f890efe73aa3262b6170c1febc08afe1" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4e3/5e9a986e86806/uuid_utils-0.16.0-pp311-pypy311_pp73-macosx_10_12_x86_64.macosx_11_0_arm64.macosx_10_12_universal2.whl", hash = "sha256:4e35e9a986e86806a61288fac3afbb51317f2580929feefd1661891ffd7b8c24" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b35/706350cf9bd48/uuid_utils-0.16.0-pp311-pypy311_pp73-macosx_10_12_x86_64.whl", hash = "sha256:b35706350cf9bd4813f1811bebe03cac09795a5a379f90cb3616171f4e9ffc9e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a4f/d5c7936a876ba/uuid_utils-0.16.0-pp311-pypy311_pp73-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:a4fd5c7936a876ba2606ba124603b559a5c2cea458c59b9c31677e6acc3c53cc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/130/f7452c1b87b7c/uuid_utils-0.16.0-pp311-pypy311_pp73-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:130f7452c1b87b7c16d0bdc1f32a1de531ae4cc4220ed4e691402bbcfc39e0a9" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d5e/e0bbbd4ca3968/uuid_utils-0.16.0-pp311-pypy311_pp73-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:d5ee0bbbd4ca3968422cd8308f0072520bc73dc760cb26c6fa75ca1aca14d210" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/dc0/824a31898ef46/uuid_utils-0.16.0-pp311-pypy311_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:dc0824a31898ef46a9d84d748c3abe27cdb615ac3773c53cc1f84fc8e66dc7c4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/abf/bf5e0c47fb31b/uuid_utils-0.16.0-pp311-pypy311_pp73-manylinux_2_5_i686.manylinux1_i686.whl", hash = "sha256:abfbf5e0c47fb31b37164a99515104e449a0bee36a071dc8b105457a2b35a5e6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/680/799a9ade01d69/uuid_utils-0.16.0-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:680799a9ade01d69c53cb9d41392ced24919d4f600bfab5060b61fca37510097" },
 ]
 
 [[package]]
@@ -4101,12 +3637,6 @@ version = "0.22.1"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/6c8/4bae345b91470/uvloop-0.22.1.tar.gz", hash = "sha256:6c84bae345b9147082b17371e3dd5d42775bddce91f885499017f4607fdaf39f" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c60/ebcd36f7b240b/uvloop-0.22.1-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:c60ebcd36f7b240b30788554b6f0782454826a0ed765d8430652621b5de674b9" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3b7/f102bf3cb1995/uvloop-0.22.1-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:3b7f102bf3cb1995cfeaee9321105e8f5da76fdb104cdad8986f85461a1b7b77" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/53c/85520781d84a4/uvloop-0.22.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:53c85520781d84a4b8b230e24a5af5b0778efdb39142b424990ff1ef7c48ba21" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/56a/2d1fae65fd821/uvloop-0.22.1-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:56a2d1fae65fd82197cb8c53c367310b3eabe1bbb9fb5a04d28e3e3520e4f702" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/406/31b049d5972c6/uvloop-0.22.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:40631b049d5972c6755b06d0bfe8233b1bd9a8a6392d9d1c45c10b6f9e9b2733" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/535/cc37b3a04f6cd/uvloop-0.22.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:535cc37b3a04f6cd2c1ef65fa1d370c9a35b6695df735fcff5427323f2cd5473" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/fe9/4b4564e865d96/uvloop-0.22.1-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:fe94b4564e865d968414598eea1a6de60adba0c040ba4ed05ac1300de402cd42" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/51e/b9bd883914834/uvloop-0.22.1-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:51eb9bd88391483410daad430813d982010f9c9c89512321f5b60e2cddbdddd6" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/700/e674a166ca577/uvloop-0.22.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:700e674a166ca5778255e0e1dc4e9d79ab2acc57b9171b79e65feba7184b3370" },
@@ -4175,20 +3705,6 @@ dependencies = [
 ]
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/c99/5fba777f1ea99/watchfiles-1.2.0.tar.gz", hash = "sha256:c995fba777f1ea992f090f9236e9284cf7a5d1a0130dd5a3d82c598cacd76838" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/704/fd259e332e01f/watchfiles-1.2.0-cp311-cp311-macosx_10_12_x86_64.whl", hash = "sha256:704fd259e332e01f9b9c178f4bce9e49027e5587cc2600eeeaf8e76e1c846201" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/654/3cf55d1700032/watchfiles-1.2.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:6543cf55d170003296d185c0af981f3e1311564907e1f4e08671fc7693a890a5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/89d/8c2394a065ca8/watchfiles-1.2.0-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:89d8c2394a065ca86f5d2910ff263ae67c127e1376ccc4f9fc35c71db879f80a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/772/b80df316480d8/watchfiles-1.2.0-cp311-cp311-manylinux_2_17_armv7l.manylinux2014_armv7l.whl", hash = "sha256:772b80df316480d894a0e3165fdd19cf77f5d17f9a787f94029465ad0e3529d1" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d15/8cd89df605382/watchfiles-1.2.0-cp311-cp311-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:d158cd89df6053823533e06fb1d73c549133bff5f0396170c0e53d9559340717" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d51/6b3283a758e08/watchfiles-1.2.0-cp311-cp311-manylinux_2_17_ppc64le.manylinux2014_ppc64le.whl", hash = "sha256:d516b3283a758e087841aedb8031549fb41ced08f3db10aa6d2bf32dc042525b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/53b/2290c92e0506d/watchfiles-1.2.0-cp311-cp311-manylinux_2_17_s390x.manylinux2014_s390x.whl", hash = "sha256:53b2290c92e0506d102cd448fbc610d87079553f86caa39d67440856a8b8bba5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a71/1b51aec4370d0/watchfiles-1.2.0-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:a711b51aec4370d0dcda5b6c09463206f133a5759341d7744b953a7b62e1100e" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e2c/a07fa7d89195e/watchfiles-1.2.0-cp311-cp311-manylinux_2_31_riscv64.whl", hash = "sha256:e2ca07fa7d89195ec0865d3d285666286740bfa83d83e5cee204043a31ecc165" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/e06/18518f282c4eb/watchfiles-1.2.0-cp311-cp311-musllinux_1_1_aarch64.whl", hash = "sha256:e0618518f282c4ebff60f5e5b1247b6d91bb8b9f4476947563a1e74acc66f3c6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0d1/91c054d0715c3/watchfiles-1.2.0-cp311-cp311-musllinux_1_1_x86_64.whl", hash = "sha256:0d191c054d0715c3c95c99df9b8dbf6fd096d8c1e021e8f212e1bd8bc444ccb5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/934/2472aff9b093c/watchfiles-1.2.0-cp311-cp311-win32.whl", hash = "sha256:9342472aff9b093c5acd4f6d8f70ae0937964ab56542502bcf5579782da69ae8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/dbd/6c97045dad812/watchfiles-1.2.0-cp311-cp311-win_amd64.whl", hash = "sha256:dbd6c97045dad81227c8d040173da044c1de08de64a5ea8b555da4aee1d5fa22" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/57a/2d9fa4fb4c2ec/watchfiles-1.2.0-cp311-cp311-win_arm64.whl", hash = "sha256:57a2d9fa4fb4c2ecae57b13dfff2c7ab53e21a2ba674fe9f05506680fcdcc0d7" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/bc1/3eb17538be00c/watchfiles-1.2.0-cp312-cp312-macosx_10_12_x86_64.whl", hash = "sha256:bc13eb17538be00c874699dc0abe4ee2bc8d50bb1166a6b9e175ef3fd7eb8f26" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/2d9/5ddc1eb691415/watchfiles-1.2.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:2d95ddc1eb6914154253d239089900813f6a767e174b8e6a50e7fdacb7e4236c" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/8f7/0d8b291ef6e88/watchfiles-1.2.0-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:8f70d8b291ef6e88d19b1f297a6905ddb978888d9272b0d05e6f53309856bcfc" },
@@ -4264,10 +3780,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/cee/9d5efd929efda/watchfiles-1.2.0-cp315-cp315-manylinux_2_31_riscv64.whl", hash = "sha256:cee9d5efd929efdac5f7e58f72b3376f676b64050a91c5b99a7094c5b2317488" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b71/8bf356bbc15e5/watchfiles-1.2.0-cp315-cp315-musllinux_1_1_aarch64.whl", hash = "sha256:b718bf356bbc15e559bd8ef41782b573b8ae0e3f177ab244b440568d7ea02cfb" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/922/c0e019fe68b3a/watchfiles-1.2.0-cp315-cp315-musllinux_1_1_x86_64.whl", hash = "sha256:922c0e019fe68b3ae392965a766b02a71ba1168c932cebc3733cd52c5fe5b377" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/467/4d49eb94706df/watchfiles-1.2.0-pp311-pypy311_pp73-macosx_10_12_x86_64.whl", hash = "sha256:4674d49eb94706dfe666c069fc0a1b646ffcf920473492e209f6d5f60d3f0cc2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/094/b9b70103d4e96/watchfiles-1.2.0-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:094b9b70103d4e963499bdea001ee3c2697b144cd9ae6218a62c0f89ec9e31db" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/b0e/f001f8c25ad0f/watchfiles-1.2.0-pp311-pypy311_pp73-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:b0ef001f8c25ad0fa9529f914c1600647ecd0f542d11c19b7894768c67b6acb7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a88/fc94e647bc4ee/watchfiles-1.2.0-pp311-pypy311_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:a88fc94e647bc4eec523f1caa540258eb71d14278b9daf72fa1e2658a98df0f0" },
 ]
 
 [[package]]
@@ -4276,15 +3788,6 @@ version = "16.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/5f6/261a5e56e8d5c/websockets-16.0.tar.gz", hash = "sha256:5f6261a5e56e8d5c42a4497b364ea24d94d9563e8fbd44e78ac40879c60179b5" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/31a/52addea25187b/websockets-16.0-cp311-cp311-macosx_10_9_universal2.whl", hash = "sha256:31a52addea25187bde0797a97d6fc3d2f92b6f72a9370792d65a6e84615ac8a8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/417/b28978cdccab2/websockets-16.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:417b28978cdccab24f46400586d128366313e8a96312e4b9362a4af504f3bbad" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/af8/0d74d4edfa3cb/websockets-16.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:af80d74d4edfa3cb9ed973a0a5ba2b2a549371f8a741e0800cb07becdd20f23d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/08d/7af67b64d2982/websockets-16.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:08d7af67b64d29823fed316505a89b86705f2b7981c07848fb5e3ea3020c1abe" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7be/95cfb0a4dae14/websockets-16.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:7be95cfb0a4dae143eaed2bcba8ac23f4892d8971311f1b06f3c6b78952ee70b" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d62/97ce39ce5c2e6/websockets-16.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:d6297ce39ce5c2e6feb13c1a996a2ded3b6832155fcfc920265c76f24c7cceb5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1c1/b30e4f497b0b3/websockets-16.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:1c1b30e4f497b0b354057f3467f56244c603a79c0d1dafce1d16c283c25f6e64" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5f4/51484aeb5cafe/websockets-16.0-cp311-cp311-win32.whl", hash = "sha256:5f451484aeb5cafee1ccf789b1b66f535409d038c56966d6101740c1614b86c6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/8d7/f0659570eefb5/websockets-16.0-cp311-cp311-win_amd64.whl", hash = "sha256:8d7f0659570eefb578dacde98e24fb60af35350193e4f56e11190787bee77dac" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/71c/989cbf3254fbd/websockets-16.0-cp312-cp312-macosx_10_13_universal2.whl", hash = "sha256:71c989cbf3254fbd5e84d3bff31e4da39c43f884e64f2551d14bb3c186230f00" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/8b6/e209ffee39ff1/websockets-16.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:8b6e209ffee39ff1b6d0fa7bfef6de950c60dfb91b8fcead17da4ee539121a79" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/868/90e837d61574c/websockets-16.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:86890e837d61574c92a97496d590968b23c2ef0aeb8a9bc9421d174cd378ae39" },
@@ -4321,11 +3824,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/32d/a954ffa281425/websockets-16.0-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:32da954ffa2814258030e5a57bc73a3635463238e797c7375dc8091327434206" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/5a4/b4cc550cb665d/websockets-16.0-cp314-cp314t-win32.whl", hash = "sha256:5a4b4cc550cb665dd8a47f868c8d04c8230f857363ad3c9caf7a0c3bf8c61ca6" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/b14/dc141ed6d2dde/websockets-16.0-cp314-cp314t-win_amd64.whl", hash = "sha256:b14dc141ed6d2dde437cddb216004bcac6a1df0935d79656387bd41632ba0bbd" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/349/f83cd6c9a4154/websockets-16.0-pp311-pypy311_pp73-macosx_10_15_x86_64.whl", hash = "sha256:349f83cd6c9a415428ee1005cadb5c2c56f4389bc06a9af16103c3bc3dcc8b7d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4a1/aba3340a8dca8/websockets-16.0-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:4a1aba3340a8dca8db6eb5a7986157f52eb9e436b74813764241981ca4888f03" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f4a/32d1bd841d4bc/websockets-16.0-pp311-pypy311_pp73-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:f4a32d1bd841d4bcbffdcb3d2ce50c09c3909fbead375ab28d0181af89fd04da" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/029/8d07ee155e2e9/websockets-16.0-pp311-pypy311_pp73-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:0298d07ee155e2e9fda5be8a9042200dd2e3bb0b8a38482156576f863a9d457c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a65/3aea902e0324b/websockets-16.0-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:a653aea902e0324b52f1613332ddf50b00c06fdaf7e92624fbf8c77c78fa5767" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/163/7db62fad1dc83/websockets-16.0-py3-none-any.whl", hash = "sha256:1637db62fad1dc833276dded54215f2c7fa46912301a24bd94d45d46a011ceec" },
 ]
 
@@ -4335,25 +3833,6 @@ version = "3.7.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/6cc/4eefbb542a5d6/xxhash-3.7.0.tar.gz", hash = "sha256:6cc4eefbb542a5d6ffd6d70ea9c502957c925e800f998c5630ecc809d6702bae" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/fdc/7d06929ae28dd/xxhash-3.7.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:fdc7d06929ae28dda98297a18eef7b0fd38991a3b405d8d7b55c9ef24c296958" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ea6/daa712f4e094a/xxhash-3.7.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:ea6daa712f4e094a30830cf01e9b47d03b24d05cc9dab8609f0d9a9db8454712" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/9e6/c0d843f1daf85/xxhash-3.7.0-cp311-cp311-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:9e6c0d843f1daf85ea23aeb053579135552bde575b7b98af20bfc667b6e4548d" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/363/c139bf15e1ac5/xxhash-3.7.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:363c139bf15e1ac5f136b981d3c077eb551299b1effede7f12faa010b8590a60" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a77/8b25874cb0f86/xxhash-3.7.0-cp311-cp311-manylinux2014_armv7l.manylinux_2_17_armv7l.manylinux_2_31_armv7l.whl", hash = "sha256:a778b25874cb0f862eaab5986bff4ca49ffb0def7c0a34c237b948b3c6c775b2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/3e1/860f1e43d40e9/xxhash-3.7.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.manylinux_2_28_ppc64le.whl", hash = "sha256:3e1860f1e43d40e9d904cf22d93e587ea42e010ebce4160877e46bcab4bc232a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/912/2ad6f867c4a0f/xxhash-3.7.0-cp311-cp311-manylinux2014_s390x.manylinux_2_17_s390x.manylinux_2_28_s390x.whl", hash = "sha256:9122ad6f867c4a0f5e655f5c3bdf89103852009dbb442a3d23e688b9e699e800" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/d7d/9110d0c3fb026/xxhash-3.7.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:d7d9110d0c3fb02679972837a033251fd186c529aa62f19c132fc909c74052b8" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/347/a93f2b4ce67ce/xxhash-3.7.0-cp311-cp311-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:347a93f2b4ce67ce61959665e32a7447c380f8347e55e100daa23766baacf0e5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/acb/b48679ddf3852/xxhash-3.7.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:acbb48679ddf3852c45280c10ff10d52ca2cd1da2e552fb81db1ff786c75d0e4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/fe1/4c356f8b23ad8/xxhash-3.7.0-cp311-cp311-musllinux_1_2_armv7l.whl", hash = "sha256:fe14c356f8b23ad811dc026077a6d4abccdaa7bce5ca98579605550657b6fcfb" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f42/0ad3d41e38194/xxhash-3.7.0-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:f420ad3d41e38194353a498bbc9561fd5a9973a27b536ce46d8583479cf44335" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/693/d02c6dc7d1aa0/xxhash-3.7.0-cp311-cp311-musllinux_1_2_ppc64le.whl", hash = "sha256:693d02c6dc7d1aa0a45921d54cd8c1ff629e09dfdc2238471507af1f7a1c6f04" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/14b/f7a54e43825ec/xxhash-3.7.0-cp311-cp311-musllinux_1_2_riscv64.whl", hash = "sha256:14bf7a54e43825ec131ee7fe3c60e142e7c2c1e676ad0f93fc893432d15414af" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ae3/a39a4d96bdb6f/xxhash-3.7.0-cp311-cp311-musllinux_1_2_s390x.whl", hash = "sha256:ae3a39a4d96bdb6f8d154fd7f490c4ad06f0532fcd2bb656052a9a7762cf5d31" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/1cc/07c639e3a77ef/xxhash-3.7.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:1cc07c639e3a77ef1d32987464d3e408565b8a3be57b545d3542b191054d9923" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/328/1ba1d1e60ee7a/xxhash-3.7.0-cp311-cp311-win32.whl", hash = "sha256:3281ba1d1e60ee7a382a7b958513ba03c2c0d5fcbd9a6f7517c0a81251a23422" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a7f/25baec4c5d851/xxhash-3.7.0-cp311-cp311-win_amd64.whl", hash = "sha256:a7f25baec4c5d851d40718d6fae52285b31683093d4ff5207e63ab306ccf14a5" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/4c2/454448ce847c7/xxhash-3.7.0-cp311-cp311-win_arm64.whl", hash = "sha256:4c2454448ce847c72635827bb75c15c5a3434b03ee1afd28cb6dc6fb2597d830" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/082/c87bfdd2b9f45/xxhash-3.7.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:082c87bfdd2b9f457606c7a4a53457f4c4b48b0cdc48de0277f4349d79bb3d7a" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/5e7/ce913b61f35b0/xxhash-3.7.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:5e7ce913b61f35b0c1c839a49ac9c8e75dd8d860150688aed353b0ce1bf409d8" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/3be/b1de3b1e9694f/xxhash-3.7.0-cp312-cp312-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:3beb1de3b1e9694fcdd853e570ee64c631c7062435d2f8c69c1adf809bc086f0" },
@@ -4459,12 +3938,6 @@ wheels = [
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/a04/a6cab47e21664/xxhash-3.7.0-cp314-cp314t-win32.whl", hash = "sha256:a04a6cab47e2166435aaf5b9e5ee41d1532cc8300efdef87f2a4d0acb7db19ed" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/865/3dd7c2eda0205/xxhash-3.7.0-cp314-cp314t-win_amd64.whl", hash = "sha256:8653dd7c2eda020545bb2c71c7f7039b53fe7434d0fc1a0a9deb79ab3f1a4fc1" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/468/f0fc114faaa4b/xxhash-3.7.0-cp314-cp314t-win_arm64.whl", hash = "sha256:468f0fc114faaa4b36699f8e328bbc3bb11dc418ba94ac52c26dd736d4b6c637" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ad3/aa71e12ee634f/xxhash-3.7.0-pp311-pypy311_pp73-macosx_10_15_x86_64.whl", hash = "sha256:ad3aa71e12ee634f22b39a0ff439357583706e50765f17f05550f92dbf128a23" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5de/686e73690cdaf/xxhash-3.7.0-pp311-pypy311_pp73-macosx_11_0_arm64.whl", hash = "sha256:5de686e73690cdaf72b96d4fa083c230ec9020bcc2627ce6316138e2cf2fe2d1" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/7fb/ec49f5341bbde/xxhash-3.7.0-pp311-pypy311_pp73-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:7fbec49f5341bbdea0c471f7d1e2fb41ae8925af9b6f28025c28defd8eb94274" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/48b/542c347c2089f/xxhash-3.7.0-pp311-pypy311_pp73-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:48b542c347c2089f43dc5a6db31d2a6f3cdb04ee33505ec6e9f653834dbb0bde" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a16/9a036bed0995e/xxhash-3.7.0-pp311-pypy311_pp73-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:a169a036bed0995e090d1493b283cc2cc8a6f5046821086b843abefff80643bc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/ec1/01643395d7f21/xxhash-3.7.0-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:ec101643395d7f21405b640f728f6f627e6986557027d740f2f9b220955edafe" },
 ]
 
 [[package]]
@@ -4473,23 +3946,6 @@ version = "0.25.0"
 source = { registry = "https://devpi.dbccloud.dk/dbc/packages/+simple/" }
 sdist = { url = "https://devpi.dbccloud.dk/root/pypi/+f/771/3e1179d162cf5/zstandard-0.25.0.tar.gz", hash = "sha256:7713e1179d162cf5c7906da876ec2ccb9c3a9dcbdffef0cc7f70c3667a205f0b" }
 wheels = [
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/933/b65d7680ea337/zstandard-0.25.0-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:933b65d7680ea337180733cf9e87293cc5500cc0eb3fc8769f4d3c88d724ec5c" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/a3f/79487c687b1fc/zstandard-0.25.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:a3f79487c687b1fc69f19e487cd949bf3aae653d181dfb5fde3bf6d18894706f" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/0bb/c9a0c65ce0eea/zstandard-0.25.0-cp311-cp311-manylinux2010_i686.manylinux2014_i686.manylinux_2_12_i686.manylinux_2_17_i686.whl", hash = "sha256:0bbc9a0c65ce0eea3c34a691e3c4b6889f5f3909ba4822ab385fab9057099431" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/015/82723b3ccd693/zstandard-0.25.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:01582723b3ccd6939ab7b3a78622c573799d5d8737b534b86d0e06ac18dbde4a" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/5f1/ad7bf88535edc/zstandard-0.25.0-cp311-cp311-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:5f1ad7bf88535edcf30038f6919abe087f606f62c00a87d7e33e7fc57cb69fcc" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/06a/cb75eebeedb77/zstandard-0.25.0-cp311-cp311-manylinux2014_s390x.manylinux_2_17_s390x.whl", hash = "sha256:06acb75eebeedb77b69048031282737717a63e71e4ae3f77cc0c3b9508320df6" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/930/0d02ea7c6506f/zstandard-0.25.0-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:9300d02ea7c6506f00e627e287e0492a5eb0371ec1670ae852fefffa6164b072" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/bfd/06b1c5584b657/zstandard-0.25.0-cp311-cp311-musllinux_1_1_aarch64.whl", hash = "sha256:bfd06b1c5584b657a2892a6014c2f4c20e0db0208c159148fa78c65f7e0b0277" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f37/3da2c1757bb7f/zstandard-0.25.0-cp311-cp311-musllinux_1_1_x86_64.whl", hash = "sha256:f373da2c1757bb7f1acaf09369cdc1d51d84131e50d5fa9863982fd626466313" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/6c0/e5a65158a7946/zstandard-0.25.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:6c0e5a65158a7946e7a7affa6418878ef97ab66636f13353b8502d7ea03c8097" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/c8e/167d5adf59476/zstandard-0.25.0-cp311-cp311-musllinux_1_2_i686.whl", hash = "sha256:c8e167d5adf59476fa3e37bee730890e389410c354771a62e3c076c86f9f7778" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/987/50a309eb2f020/zstandard-0.25.0-cp311-cp311-musllinux_1_2_ppc64le.whl", hash = "sha256:98750a309eb2f020da61e727de7d7ba3c57c97cf6213f6f6277bb7fb42a8e065" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/22a/086cff1b6ceca/zstandard-0.25.0-cp311-cp311-musllinux_1_2_s390x.whl", hash = "sha256:22a086cff1b6ceca18a8dd6096ec631e430e93a8e70a9ca5efa7561a00f826fa" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/72d/35d7aa0bba323/zstandard-0.25.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:72d35d7aa0bba323965da807a462b0966c91608ef3a48ba761678cb20ce5d8b7" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/f5a/eea11ded7320a/zstandard-0.25.0-cp311-cp311-win32.whl", hash = "sha256:f5aeea11ded7320a84dcdd62a3d95b5186834224a9e55b92ccae35d21a8b63d4" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/daa/b68faadb84706/zstandard-0.25.0-cp311-cp311-win_amd64.whl", hash = "sha256:daab68faadb847063d0c56f361a289c4f268706b598afbf9ad113cbe5c38b6b2" },
-    { url = "https://devpi.dbccloud.dk/root/pypi/+f/22a/06c5df3751bb7/zstandard-0.25.0-cp311-cp311-win_arm64.whl", hash = "sha256:22a06c5df3751bb7dc67406f5374734ccee8ed37fc5981bf1ad7041831fa1137" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/7b3/c3a3ab9daa3ee/zstandard-0.25.0-cp312-cp312-macosx_10_13_x86_64.whl", hash = "sha256:7b3c3a3ab9daa3eed242d6ecceead93aebbb8f5f84318d82cee643e019c4b73b" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/913/cbd31a400febf/zstandard-0.25.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:913cbd31a400febff93b564a23e17c3ed2d56c064006f54efec210d586171c00" },
     { url = "https://devpi.dbccloud.dk/root/pypi/+f/011/d388c76b11a0c/zstandard-0.25.0-cp312-cp312-manylinux2010_i686.manylinux2014_i686.manylinux_2_12_i686.manylinux_2_17_i686.whl", hash = "sha256:011d388c76b11a0c165374ce660ce2c8efa8e5d87f34996aa80f9c0816698b64" },
